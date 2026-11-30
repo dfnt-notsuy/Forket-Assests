@@ -1,6 +1,6 @@
 [
   {
-    "section": "🎬 Nền Động",
+    "name": "🎬 Nền Động",
     "items": [
       {
         "type": "static_content",
@@ -203,7 +203,7 @@
     ]
   },
   {
-    "section": "🌙 Nền Chill",
+    "name": "🌙 Nền Chill",
     "items": [
       {
         "type": "static_content",
@@ -318,7 +318,7 @@
     ]
   },
   {
-    "section": "🔥 Bắt Trend & Vô Tri",
+    "name": "🔥 Bắt Trend & Vô Tri",
     "items": [
       {
         "type": "static_content",
@@ -663,7 +663,7 @@
     ]
   },
   {
-    "section": "📸 Đăng Ảnh & Flex Nhẹ",
+    "name": "📸 Đăng Ảnh & Flex Nhẹ",
     "items": [
       {
         "type": "static_content",
@@ -1008,7 +1008,7 @@
     ]
   },
   {
-    "section": "💘 Thả Thính Cợt Nhả",
+    "name": "💘 Thả Thính Cợt Nhả",
     "items": [
       {
         "type": "static_content",
@@ -1353,7 +1353,7 @@
     ]
   },
   {
-    "section": "😶 Tỉnh Tình & Khịa Nhẹ",
+    "name": "😶 Tỉnh Tình & Khịa Nhẹ",
     "items": [
       {
         "type": "static_content",
@@ -1613,7 +1613,7 @@
     ]
   },
   {
-    "section": "📚 Đi Học, Đi Làm & Hết Tiền",
+    "name": "📚 Đi Học, Đi Làm & Hết Tiền",
     "items": [
       {
         "type": "static_content",
@@ -1873,7 +1873,7 @@
     ]
   },
   {
-    "section": "🎉 Hội Bạn & Đi Chơi",
+    "name": "🎉 Hội Bạn & Đi Chơi",
     "items": [
       {
         "type": "static_content",
@@ -2048,7 +2048,7 @@
     ]
   },
   {
-    "section": "🔥 Trend 2026",
+    "name": "🔥 Trend 2026",
     "items": [
       {
         "type": "static_content",
@@ -2376,7 +2376,7 @@
     ]
   },
   {
-    "section": "💬 Trend 2025 Viral",
+    "name": "💬 Trend 2025 Viral",
     "items": [
       {
         "type": "static_content",
@@ -3214,7 +3214,7 @@
     ]
   },
   {
-    "section": "😂 Meme & Cửa Miệng",
+    "name": "😂 Meme & Cửa Miệng",
     "items": [
       {
         "type": "static_content",
