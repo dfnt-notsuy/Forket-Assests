@@ -1,0 +1,3561 @@
+[
+  {
+    "section": "🎬 Nền Động",
+    "items": [
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Trời trở lạnh rồi đó nha",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "❄️"
+        },
+        "background": {
+          "image": {
+            "type": "image",
+            "source": "url",
+            "data": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/Caption/gifs/capbg_snow.gif"
+          },
+          "colors": [
+            "#0B1026",
+            "#1B2A4A"
+          ]
+        },
+        "overlay_id": "caption:nd_snow"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Mưa này chỉ muốn nằm",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🌧️"
+        },
+        "background": {
+          "image": {
+            "type": "image",
+            "source": "url",
+            "data": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/Caption/gifs/capbg_rain.gif"
+          },
+          "colors": [
+            "#0A0E1A",
+            "#1A2333"
+          ]
+        },
+        "overlay_id": "caption:nd_rain"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Dịu dàng như hoa anh đào",
+        "text_color": "#5A2A3A",
+        "icon": {
+          "type": "emoji",
+          "data": "🌸"
+        },
+        "background": {
+          "image": {
+            "type": "image",
+            "source": "url",
+            "data": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/Caption/gifs/capbg_sakura.gif"
+          },
+          "colors": [
+            "#FFD1DC",
+            "#FF8FB1"
+          ]
+        },
+        "overlay_id": "caption:nd_sakura"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Vibe hôm nay là đây",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🎵"
+        },
+        "background": {
+          "image": {
+            "type": "image",
+            "source": "url",
+            "data": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/Caption/gifs/capbg_music.gif"
+          },
+          "colors": [
+            "#1E1B4B",
+            "#5B21B6"
+          ]
+        },
+        "overlay_id": "caption:nd_music"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Bùng cháy hết mình đi",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🎆"
+        },
+        "background": {
+          "image": {
+            "type": "image",
+            "source": "url",
+            "data": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/Caption/gifs/capbg_fireworks.gif"
+          },
+          "colors": [
+            "#060614",
+            "#0E0A22"
+          ]
+        },
+        "overlay_id": "caption:nd_fireworks"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Tim này gửi cậu nè",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "💗"
+        },
+        "background": {
+          "image": {
+            "type": "image",
+            "source": "url",
+            "data": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/Caption/gifs/capbg_hearts.gif"
+          },
+          "colors": [
+            "#FF9A9E",
+            "#FA709A"
+          ]
+        },
+        "overlay_id": "caption:nd_hearts"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Lấp lánh dưới trời sao",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "✨"
+        },
+        "background": {
+          "image": {
+            "type": "image",
+            "source": "url",
+            "data": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/Caption/gifs/capbg_stars.gif"
+          },
+          "colors": [
+            "#0A0A2A",
+            "#1A1A4A"
+          ]
+        },
+        "overlay_id": "caption:nd_stars"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Quẩy lên nào anh em",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🎉"
+        },
+        "background": {
+          "image": {
+            "type": "image",
+            "source": "url",
+            "data": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/Caption/gifs/capbg_confetti.gif"
+          },
+          "colors": [
+            "#18182E",
+            "#2C1E46"
+          ]
+        },
+        "overlay_id": "caption:nd_confetti"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Giấc mơ cực quang",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🌌"
+        },
+        "background": {
+          "image": {
+            "type": "image",
+            "source": "url",
+            "data": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/Caption/gifs/capbg_aurora.gif"
+          },
+          "colors": [
+            "#080C1E",
+            "#13224A"
+          ]
+        },
+        "overlay_id": "caption:nd_aurora"
+      }
+    ]
+  },
+  {
+    "section": "🌙 Nền Chill",
+    "items": [
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Hoàng hôn chữa lành",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🌅"
+        },
+        "background": {
+          "image": {
+            "type": "image",
+            "source": "url",
+            "data": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/Caption/images/capbg_chill_sunset.jpg"
+          },
+          "colors": [
+            "#FF9A00",
+            "#FF3D7F"
+          ]
+        },
+        "overlay_id": "caption:ch_sunset"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Chill như sóng biển",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🌊"
+        },
+        "background": {
+          "image": {
+            "type": "image",
+            "source": "url",
+            "data": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/Caption/images/capbg_chill_ocean.jpg"
+          },
+          "colors": [
+            "#007991",
+            "#78E0D9"
+          ]
+        },
+        "overlay_id": "caption:ch_ocean"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Đêm nay yên bình ghê",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🌙"
+        },
+        "background": {
+          "image": {
+            "type": "image",
+            "source": "url",
+            "data": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/Caption/images/capbg_chill_night.jpg"
+          },
+          "colors": [
+            "#141E3C",
+            "#5A468C"
+          ]
+        },
+        "overlay_id": "caption:ch_night"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Nhẹ nhàng tông pastel",
+        "text_color": "#4A3A52",
+        "icon": {
+          "type": "emoji",
+          "data": "🩷"
+        },
+        "background": {
+          "image": {
+            "type": "image",
+            "source": "url",
+            "data": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/Caption/images/capbg_chill_pastel.jpg"
+          },
+          "colors": [
+            "#FFC8DD",
+            "#BDE0FE"
+          ]
+        },
+        "overlay_id": "caption:ch_pastel"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Tươi mát một chút nào",
+        "text_color": "#2E4A3A",
+        "icon": {
+          "type": "emoji",
+          "data": "🌿"
+        },
+        "background": {
+          "image": {
+            "type": "image",
+            "source": "url",
+            "data": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/Caption/images/capbg_chill_mint.jpg"
+          },
+          "colors": [
+            "#96C9B9",
+            "#F6EDB2"
+          ]
+        },
+        "overlay_id": "caption:ch_mint"
+      }
+    ]
+  },
+  {
+    "section": "🔥 Bắt Trend & Vô Tri",
+    "items": [
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Bá khí có thừa, số dư có hạn.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "👑"
+        },
+        "background": {
+          "colors": [
+            "#ED213A",
+            "#93291E"
+          ]
+        },
+        "overlay_id": "caption:vt_ba_khi"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Tuyệt vời, uống nào! Trà đá thôi.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🧃"
+        },
+        "background": {
+          "colors": [
+            "#59C173",
+            "#A17FE0"
+          ]
+        },
+        "overlay_id": "caption:vt_tuyet_voi"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Nhiệm vụ hệ thống: chụp ảnh rồi về.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🎯"
+        },
+        "background": {
+          "colors": [
+            "#4776E6",
+            "#8E54E9"
+          ]
+        },
+        "overlay_id": "caption:vt_nhiem_vu"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Gu mình khá niche: thích người thích mình.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🫠"
+        },
+        "background": {
+          "colors": [
+            "#F7971E",
+            "#FFD200"
+          ]
+        },
+        "overlay_id": "caption:vt_gu_niche"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Cổ điển, tôn trọng. Nghèo bền vững.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🏛️"
+        },
+        "background": {
+          "colors": [
+            "#373B44",
+            "#4286F4"
+          ]
+        },
+        "overlay_id": "caption:vt_co_dien"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Cảnh báo có hát, chưa cảnh báo hát hay.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🎤"
+        },
+        "background": {
+          "colors": [
+            "#DA22FF",
+            "#9733EE"
+          ]
+        },
+        "overlay_id": "caption:vt_canh_bao_hat"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Ở nhà nghĩ caption mệt quá.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "😮‍💨"
+        },
+        "background": {
+          "colors": [
+            "#606C88",
+            "#3F4C6B"
+          ]
+        },
+        "overlay_id": "caption:vt_di_lam"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Cái tôi cao, chiều cao thì khiêm tốn.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "📏"
+        },
+        "background": {
+          "colors": [
+            "#FC466B",
+            "#3F5EFB"
+          ]
+        },
+        "overlay_id": "caption:vt_cai_toi"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "+1 người đẹp, −1 người tỉnh táo.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "💅"
+        },
+        "background": {
+          "colors": [
+            "#FF9A9E",
+            "#FECFEF"
+          ]
+        },
+        "overlay_id": "caption:vt_plus_dep"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Aura lúc đi vào, quê lúc đi ra.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🌀"
+        },
+        "background": {
+          "colors": [
+            "#6A3093",
+            "#A044FF"
+          ]
+        },
+        "overlay_id": "caption:vt_aura"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Đang cày thần thái thì mẹ gọi rửa bát.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🍽️"
+        },
+        "background": {
+          "colors": [
+            "#E65C00",
+            "#F9D423"
+          ]
+        },
+        "overlay_id": "caption:vt_rua_bat"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Nhiệm vụ khó quá, em xin làm NPC.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🎮"
+        },
+        "background": {
+          "colors": [
+            "#134E5E",
+            "#71B280"
+          ]
+        },
+        "overlay_id": "caption:vt_npc"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Nhìn bí ẩn vì chính mình chưa hiểu mình.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🔮"
+        },
+        "background": {
+          "colors": [
+            "#200122",
+            "#6F0000"
+          ]
+        },
+        "overlay_id": "caption:vt_bi_an"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Bá khí này không thanh toán được tiền phòng.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "💸"
+        },
+        "background": {
+          "colors": [
+            "#CB2D3E",
+            "#EF473A"
+          ]
+        },
+        "overlay_id": "caption:vt_ba_khi_tien_phong"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Hôm nay lên đồ, ngày mai lên phường đóng giấy.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "📄"
+        },
+        "background": {
+          "colors": [
+            "#2C3E50",
+            "#4CA1AF"
+          ]
+        },
+        "overlay_id": "caption:vt_len_phuong"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Đẹp kiểu này mà chưa có fandom?",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "⭐"
+        },
+        "background": {
+          "colors": [
+            "#F953C6",
+            "#B91D73"
+          ]
+        },
+        "overlay_id": "caption:vt_fandom"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Đang sống thì bị chụp lén, may vẫn đẹp.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "📸"
+        },
+        "background": {
+          "colors": [
+            "#11998E",
+            "#38EF7D"
+          ]
+        },
+        "overlay_id": "caption:vt_chup_len"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Mặt này mà phải tự thả tim.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "💔"
+        },
+        "background": {
+          "colors": [
+            "#FF416C",
+            "#FF4B2B"
+          ]
+        },
+        "overlay_id": "caption:vt_tu_tha_tim"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Không có nội dung, chỉ có nhan sắc.",
+        "text_color": "#1A1A1A",
+        "icon": {
+          "type": "emoji",
+          "data": "✨"
+        },
+        "background": {
+          "colors": [
+            "#FDDB92",
+            "#D1FDFF"
+          ]
+        },
+        "overlay_id": "caption:vt_nhan_sac"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Xin lỗi vì xuất hiện hơi có visual.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🙇"
+        },
+        "background": {
+          "colors": [
+            "#FC5C7D",
+            "#6A82FB"
+          ]
+        },
+        "overlay_id": "caption:vt_xin_loi_visual"
+      }
+    ]
+  },
+  {
+    "section": "📸 Đăng Ảnh & Flex Nhẹ",
+    "items": [
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Ảnh này không đăng thì thiệt cho internet.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🌐"
+        },
+        "background": {
+          "colors": [
+            "#1FA2FF",
+            "#12D8FA"
+          ]
+        },
+        "overlay_id": "caption:flex_thiet_internet"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Đăng ảnh để xác nhận tài khoản còn chủ.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "✅"
+        },
+        "background": {
+          "colors": [
+            "#56CCF2",
+            "#2F80ED"
+          ]
+        },
+        "overlay_id": "caption:flex_xac_nhan"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Ngoài đời hơi lag, lên ảnh khá nét.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "📷"
+        },
+        "background": {
+          "colors": [
+            "#4A00E0",
+            "#8E2DE2"
+          ]
+        },
+        "overlay_id": "caption:flex_ngoai_doi_lag"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Một chút nhan sắc, nhiều chút chỉnh màu.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🎨"
+        },
+        "background": {
+          "colors": [
+            "#F093FB",
+            "#F5576C"
+          ]
+        },
+        "overlay_id": "caption:flex_chinh_mau"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Góc này ổn, cuộc đời để tính sau.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "📐"
+        },
+        "background": {
+          "colors": [
+            "#0099F7",
+            "#F11712"
+          ]
+        },
+        "overlay_id": "caption:flex_goc_nay"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Được cái ăn ảnh, còn ăn nói hên xui.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🎲"
+        },
+        "background": {
+          "colors": [
+            "#FF512F",
+            "#DD2476"
+          ]
+        },
+        "overlay_id": "caption:flex_an_anh"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Camera thường, sự tự tin bất thường.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "💪"
+        },
+        "background": {
+          "colors": [
+            "#D31027",
+            "#EA384D"
+          ]
+        },
+        "overlay_id": "caption:flex_tu_tin"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Đẹp chưa chắc thắng, nhưng ảnh này mình đăng.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🏆"
+        },
+        "background": {
+          "colors": [
+            "#F7971E",
+            "#FFD200"
+          ]
+        },
+        "overlay_id": "caption:flex_van_dang"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Hôm nay có giao diện, chưa có kế hoạch.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "📱"
+        },
+        "background": {
+          "colors": [
+            "#373B44",
+            "#4286F4"
+          ]
+        },
+        "overlay_id": "caption:flex_giao_dien"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Chưa có thành tựu mới, có ảnh mới.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🖼️"
+        },
+        "background": {
+          "colors": [
+            "#355C7D",
+            "#6C5B7B"
+          ]
+        },
+        "overlay_id": "caption:flex_chua_thanh_tuu"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Visual đang online, não đang bảo trì.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🔧"
+        },
+        "background": {
+          "colors": [
+            "#141E30",
+            "#243B55"
+          ]
+        },
+        "overlay_id": "caption:flex_bao_tri"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Đăng nhẹ một tấm, mong phản ứng mạnh.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🔔"
+        },
+        "background": {
+          "colors": [
+            "#DA22FF",
+            "#9733EE"
+          ]
+        },
+        "overlay_id": "caption:flex_phan_ung_manh"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Mình ngoài đời có thật, màu ảnh thì không.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🎭"
+        },
+        "background": {
+          "colors": [
+            "#0F2027",
+            "#203A43"
+          ]
+        },
+        "overlay_id": "caption:flex_mau_thi_khong"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Tấm này mẹ chê, mình vẫn đăng.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "😤"
+        },
+        "background": {
+          "colors": [
+            "#CB2D3E",
+            "#EF473A"
+          ]
+        },
+        "overlay_id": "caption:flex_me_che"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Không định flex, tại ánh sáng hợp tác.",
+        "text_color": "#1A1A1A",
+        "icon": {
+          "type": "emoji",
+          "data": "☀️"
+        },
+        "background": {
+          "colors": [
+            "#FDDB92",
+            "#D1FDFF"
+          ]
+        },
+        "overlay_id": "caption:flex_anh_sang"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Hướng nội nhưng ảnh phải hướng tới nhiều người.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🎯"
+        },
+        "background": {
+          "colors": [
+            "#1D976C",
+            "#93F9B9"
+          ]
+        },
+        "overlay_id": "caption:flex_huong_noi"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Outfit có đầu tư, bữa tối có mì gói.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🍜"
+        },
+        "background": {
+          "colors": [
+            "#E65C00",
+            "#F9D423"
+          ]
+        },
+        "overlay_id": "caption:flex_mi_goi"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Thần thái tổng tài, tài khoản tổng đài.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "📞"
+        },
+        "background": {
+          "colors": [
+            "#232526",
+            "#414345"
+          ]
+        },
+        "overlay_id": "caption:flex_tong_tai"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Bạn đẹp nhờ mình chưa đăng ảnh dìm.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🤫"
+        },
+        "background": {
+          "colors": [
+            "#667EEA",
+            "#764BA2"
+          ]
+        },
+        "overlay_id": "caption:flex_ban_dim"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Xin phép chiếm một ô trên bảng tin.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🗂️"
+        },
+        "background": {
+          "colors": [
+            "#FC466B",
+            "#3F5EFB"
+          ]
+        },
+        "overlay_id": "caption:flex_bang_tin"
+      }
+    ]
+  },
+  {
+    "section": "💘 Thả Thính Cợt Nhả",
+    "items": [
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Cơm nước gì chưa? Mình cũng chưa biết nấu.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🍚"
+        },
+        "background": {
+          "colors": [
+            "#F7971E",
+            "#FFD200"
+          ]
+        },
+        "overlay_id": "caption:thinh_com_nuoc"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Gu em đơn giản: anh, nhưng phải thích em.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🎯"
+        },
+        "background": {
+          "colors": [
+            "#FF758C",
+            "#FF7EB3"
+          ]
+        },
+        "overlay_id": "caption:thinh_gu_don_gian"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Không thiếu người xem story, thiếu đúng người trả lời.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "👁️"
+        },
+        "background": {
+          "colors": [
+            "#4A00E0",
+            "#8E2DE2"
+          ]
+        },
+        "overlay_id": "caption:thinh_tra_loi"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Tim em còn chỗ, xe em còn xăng.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "⛽"
+        },
+        "background": {
+          "colors": [
+            "#1D976C",
+            "#93F9B9"
+          ]
+        },
+        "overlay_id": "caption:thinh_con_cho"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Mình hợp nhau đó, ít nhất em tự thấy vậy.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🧩"
+        },
+        "background": {
+          "colors": [
+            "#FC5C7D",
+            "#6A82FB"
+          ]
+        },
+        "overlay_id": "caption:thinh_hop_nhau"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Em không khó tán, anh đang thiếu thao tác.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🕹️"
+        },
+        "background": {
+          "colors": [
+            "#DA22FF",
+            "#9733EE"
+          ]
+        },
+        "overlay_id": "caption:thinh_thao_tac"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Đừng thả tim nữa, thả lịch hẹn đi.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "📅"
+        },
+        "background": {
+          "colors": [
+            "#FF416C",
+            "#FF4B2B"
+          ]
+        },
+        "overlay_id": "caption:thinh_lich_hen"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Anh cứ bật đèn xanh, em tự tìm đường.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🚦"
+        },
+        "background": {
+          "colors": [
+            "#11998E",
+            "#38EF7D"
+          ]
+        },
+        "overlay_id": "caption:thinh_den_xanh"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Người gì đâu, làm mất tập trung cả buổi.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "😵"
+        },
+        "background": {
+          "colors": [
+            "#E65C00",
+            "#F9D423"
+          ]
+        },
+        "overlay_id": "caption:thinh_mat_tap_trung"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Định sống kín tiếng mà thích anh hơi ồn.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🔊"
+        },
+        "background": {
+          "colors": [
+            "#0F2027",
+            "#2C5364"
+          ]
+        },
+        "overlay_id": "caption:thinh_kin_tieng"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Anh có giao diện hợp với tương lai em.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🖥️"
+        },
+        "background": {
+          "colors": [
+            "#1FA2FF",
+            "#12D8FA"
+          ]
+        },
+        "overlay_id": "caption:thinh_giao_dien"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Em đăng ảnh phong cảnh, anh chỉ cần khen em.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🌄"
+        },
+        "background": {
+          "colors": [
+            "#FF512F",
+            "#F09819"
+          ]
+        },
+        "overlay_id": "caption:thinh_khen_em"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Không cần dịch, em đang tán anh đó.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "💬"
+        },
+        "background": {
+          "colors": [
+            "#F953C6",
+            "#B91D73"
+          ]
+        },
+        "overlay_id": "caption:thinh_tan_anh"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Đang độc thân, không nghĩa là thích độc thân.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🪑"
+        },
+        "background": {
+          "colors": [
+            "#355C7D",
+            "#6C5B7B"
+          ]
+        },
+        "overlay_id": "caption:thinh_doc_than"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Anh rep một câu, em tự viết tiếp chuyện tình.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "📖"
+        },
+        "background": {
+          "colors": [
+            "#667EEA",
+            "#764BA2"
+          ]
+        },
+        "overlay_id": "caption:thinh_rep_cau"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Trái tim chưa cập nhật trạng thái, chờ anh xác nhận.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "❓"
+        },
+        "background": {
+          "colors": [
+            "#ED213A",
+            "#93291E"
+          ]
+        },
+        "overlay_id": "caption:thinh_xac_nhan"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Tình cảm này khá niche — anh chưa biết đâu.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🤫"
+        },
+        "background": {
+          "colors": [
+            "#6A3093",
+            "#A044FF"
+          ]
+        },
+        "overlay_id": "caption:thinh_niche_tinh"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Cho xin một tín hiệu, em tự lo phần delulu.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🌈"
+        },
+        "background": {
+          "colors": [
+            "#FF61D2",
+            "#FE9090"
+          ]
+        },
+        "overlay_id": "caption:thinh_delulu"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Em hướng nội, riêng anh em hướng tới.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🧭"
+        },
+        "background": {
+          "colors": [
+            "#2193B0",
+            "#6DD5ED"
+          ]
+        },
+        "overlay_id": "caption:thinh_huong_toi"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Anh không cần hoàn hảo, cần chủ động.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🚀"
+        },
+        "background": {
+          "colors": [
+            "#FC466B",
+            "#3F5EFB"
+          ]
+        },
+        "overlay_id": "caption:thinh_chu_dong"
+      }
+    ]
+  },
+  {
+    "section": "😶 Tỉnh Tình & Khịa Nhẹ",
+    "items": [
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Đã hết suy, hiện đang đói.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🍜"
+        },
+        "background": {
+          "colors": [
+            "#E65C00",
+            "#F9D423"
+          ]
+        },
+        "overlay_id": "caption:kia_het_suy"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Mối quan hệ kết thúc, ảnh đẹp vẫn dùng.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🖼️"
+        },
+        "background": {
+          "colors": [
+            "#141E30",
+            "#243B55"
+          ]
+        },
+        "overlay_id": "caption:kia_anh_dep"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Không quay lại, đường đó hay tắc.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🚧"
+        },
+        "background": {
+          "colors": [
+            "#373B44",
+            "#4286F4"
+          ]
+        },
+        "overlay_id": "caption:kia_tac_duong"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Từng là ngoại lệ, giờ là ví dụ.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "📌"
+        },
+        "background": {
+          "colors": [
+            "#232526",
+            "#414345"
+          ]
+        },
+        "overlay_id": "caption:kia_vi_du"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Xin lỗi vì đã rep nhanh hơn khả năng suy nghĩ.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "⚡"
+        },
+        "background": {
+          "colors": [
+            "#CB2D3E",
+            "#EF473A"
+          ]
+        },
+        "overlay_id": "caption:kia_rep_nhanh"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Red flag mà tưởng thảm đỏ.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🚩"
+        },
+        "background": {
+          "colors": [
+            "#ED213A",
+            "#93291E"
+          ]
+        },
+        "overlay_id": "caption:kia_tham_do"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Không bị ghost, người ta đang diễn vai vô hình.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "👻"
+        },
+        "background": {
+          "colors": [
+            "#0F2027",
+            "#2C5364"
+          ]
+        },
+        "overlay_id": "caption:kia_ghost"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Đã thu hồi quyền truy cập vào cuộc đời.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🔒"
+        },
+        "background": {
+          "colors": [
+            "#200122",
+            "#6F0000"
+          ]
+        },
+        "overlay_id": "caption:kia_thu_hoi"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Tưởng gặp đúng người, hóa ra đúng bài học.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "📚"
+        },
+        "background": {
+          "colors": [
+            "#606C88",
+            "#3F4C6B"
+          ]
+        },
+        "overlay_id": "caption:kia_bai_hoc"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Người ta thả thính, mình tự ký hợp đồng.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "📝"
+        },
+        "background": {
+          "colors": [
+            "#4A00E0",
+            "#8E2DE2"
+          ]
+        },
+        "overlay_id": "caption:kia_hop_dong"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Hết duyên thì thôi, hết tiền mới căng.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "💸"
+        },
+        "background": {
+          "colors": [
+            "#D38312",
+            "#A83279"
+          ]
+        },
+        "overlay_id": "caption:kia_het_duyen"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Em ổn, chỉ có lịch sử tìm kiếm hơi bất ổn.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🔍"
+        },
+        "background": {
+          "colors": [
+            "#355C7D",
+            "#6C5B7B"
+          ]
+        },
+        "overlay_id": "caption:kia_lich_su"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Mất anh rồi, em tìm được góc chụp mới.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "📸"
+        },
+        "background": {
+          "colors": [
+            "#11998E",
+            "#38EF7D"
+          ]
+        },
+        "overlay_id": "caption:kia_goc_moi"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Thôi không phân tích nữa, người ta không thích mình.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🤷"
+        },
+        "background": {
+          "colors": [
+            "#667EEA",
+            "#764BA2"
+          ]
+        },
+        "overlay_id": "caption:kia_khong_thich"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Tự dưng tỉnh, hết thấy đẹp trai.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🧊"
+        },
+        "background": {
+          "colors": [
+            "#2193B0",
+            "#6DD5ED"
+          ]
+        },
+        "overlay_id": "caption:kia_tinh_dep_trai"
+      }
+    ]
+  },
+  {
+    "section": "📚 Đi Học, Đi Làm & Hết Tiền",
+    "items": [
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Deadline dí, mình né bằng giấc ngủ.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "😴"
+        },
+        "background": {
+          "colors": [
+            "#141E30",
+            "#243B55"
+          ]
+        },
+        "overlay_id": "caption:hoc_deadline_ngu"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Có mặt ở lớp, tâm trí chưa điểm danh.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "👻"
+        },
+        "background": {
+          "colors": [
+            "#0F2027",
+            "#203A43"
+          ]
+        },
+        "overlay_id": "caption:hoc_diem_danh"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Kiến thức chưa vào, tiền học đã ra.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "💸"
+        },
+        "background": {
+          "colors": [
+            "#CB2D3E",
+            "#EF473A"
+          ]
+        },
+        "overlay_id": "caption:hoc_tien_ra"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Học nhóm 5 người, 1 người chia sẻ màn hình.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "💻"
+        },
+        "background": {
+          "colors": [
+            "#373B44",
+            "#4286F4"
+          ]
+        },
+        "overlay_id": "caption:hoc_man_hinh"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Em có ước mơ: sáng mai được nghỉ.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🌙"
+        },
+        "background": {
+          "colors": [
+            "#355C7D",
+            "#6C5B7B"
+          ]
+        },
+        "overlay_id": "caption:hoc_uoc_mo"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Đi làm vì đam mê được chuyển khoản.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "💳"
+        },
+        "background": {
+          "colors": [
+            "#1D976C",
+            "#93F9B9"
+          ]
+        },
+        "overlay_id": "caption:hoc_chuyen_khoan"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Lương chưa về, giỏ hàng đã đứng đợi.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🛒"
+        },
+        "background": {
+          "colors": [
+            "#F7971E",
+            "#FFD200"
+          ]
+        },
+        "overlay_id": "caption:hoc_gio_hang"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Số dư khá niche, ít người từng thấy.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🏦"
+        },
+        "background": {
+          "colors": [
+            "#232526",
+            "#414345"
+          ]
+        },
+        "overlay_id": "caption:hoc_so_du"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Mới đầu tháng, ví đã có lời trăn trối.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "👛"
+        },
+        "background": {
+          "colors": [
+            "#ED213A",
+            "#93291E"
+          ]
+        },
+        "overlay_id": "caption:hoc_loi_tran_troi"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Chữa lành xong, tài chính cần cấp cứu.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🚑"
+        },
+        "background": {
+          "colors": [
+            "#FC466B",
+            "#3F5EFB"
+          ]
+        },
+        "overlay_id": "caption:hoc_chua_lanh"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Không phải lười, đang chờ cảm hứng hết hạn.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "⏳"
+        },
+        "background": {
+          "colors": [
+            "#6A3093",
+            "#A044FF"
+          ]
+        },
+        "overlay_id": "caption:hoc_cam_hung"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Não mở nhiều tab, tab nào cũng đứng.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🌀"
+        },
+        "background": {
+          "colors": [
+            "#4A00E0",
+            "#8E2DE2"
+          ]
+        },
+        "overlay_id": "caption:hoc_tab_dung"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Hôm nay năng suất: xóa được 3 cái báo thức.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "⏰"
+        },
+        "background": {
+          "colors": [
+            "#134E5E",
+            "#71B280"
+          ]
+        },
+        "overlay_id": "caption:hoc_bao_thuc"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Trưởng thành là tự mua trà sữa rồi tự tiếc.",
+        "text_color": "#2C1E00",
+        "icon": {
+          "type": "emoji",
+          "data": "🧋"
+        },
+        "background": {
+          "colors": [
+            "#FFE259",
+            "#FFA751"
+          ]
+        },
+        "overlay_id": "caption:hoc_tra_sua_tiec"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Người ta có của để dành, mình có đồ ăn để quên.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🍕"
+        },
+        "background": {
+          "colors": [
+            "#E65C00",
+            "#F9D423"
+          ]
+        },
+        "overlay_id": "caption:hoc_de_quen"
+      }
+    ]
+  },
+  {
+    "section": "🎉 Hội Bạn & Đi Chơi",
+    "items": [
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Anh em cứ thế thôi, đứa nào giàu nhớ báo.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "📲"
+        },
+        "background": {
+          "colors": [
+            "#F7971E",
+            "#FFD200"
+          ]
+        },
+        "overlay_id": "caption:ban_nho_bao"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Hội ít người, nhiều chuyện.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🫂"
+        },
+        "background": {
+          "colors": [
+            "#FC5C7D",
+            "#6A82FB"
+          ]
+        },
+        "overlay_id": "caption:ban_nhieu_chuyen"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Đi chữa lành, về có thêm ảnh dìm nhau.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "📸"
+        },
+        "background": {
+          "colors": [
+            "#11998E",
+            "#38EF7D"
+          ]
+        },
+        "overlay_id": "caption:ban_dim_anh"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Chuyến đi thành công: chưa đứa nào hủy kèo.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "✅"
+        },
+        "background": {
+          "colors": [
+            "#1D976C",
+            "#93F9B9"
+          ]
+        },
+        "overlay_id": "caption:ban_chua_huy"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Tình bạn bền nhờ chưa đăng hết ảnh nhau.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🗂️"
+        },
+        "background": {
+          "colors": [
+            "#DA22FF",
+            "#9733EE"
+          ]
+        },
+        "overlay_id": "caption:ban_chua_dang"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Mỗi đứa một tính, chung một đứa giữ ảnh.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🗄️"
+        },
+        "background": {
+          "colors": [
+            "#373B44",
+            "#4286F4"
+          ]
+        },
+        "overlay_id": "caption:ban_giu_anh"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Ra ngoài hấp thụ vitamin hóng chuyện.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "👂"
+        },
+        "background": {
+          "colors": [
+            "#F953C6",
+            "#B91D73"
+          ]
+        },
+        "overlay_id": "caption:ban_hong_chuyen"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Hôm nay sống chậm vì đứa chụp ảnh chưa tới.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "⌛"
+        },
+        "background": {
+          "colors": [
+            "#606C88",
+            "#3F4C6B"
+          ]
+        },
+        "overlay_id": "caption:ban_chua_toi"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Cả đời không rực rỡ thì sao? Tấm này bật flash.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "⚡"
+        },
+        "background": {
+          "colors": [
+            "#FF9D00",
+            "#FFD700"
+          ]
+        },
+        "overlay_id": "caption:ban_bat_flash"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Hết caption rồi, ai đẹp người đó tự hiểu.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "😌"
+        },
+        "background": {
+          "colors": [
+            "#FC466B",
+            "#3F5EFB"
+          ]
+        },
+        "overlay_id": "caption:ban_tu_hieu"
+      }
+    ]
+  },
+  {
+    "section": "🔥 Trend 2026",
+    "items": [
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Hồi chiều trời mưa.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🌧️"
+        },
+        "background": {
+          "colors": [
+            "#3A7BD5",
+            "#3A6073"
+          ]
+        },
+        "overlay_id": "caption:t26_hoi_chieu_mua"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Thế mà lại hay.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "😏"
+        },
+        "background": {
+          "colors": [
+            "#373B44",
+            "#4286F4"
+          ]
+        },
+        "overlay_id": "caption:t26_the_ma_hay"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Tuyệt vời, uống nào!",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🥂"
+        },
+        "background": {
+          "colors": [
+            "#11998E",
+            "#38EF7D"
+          ]
+        },
+        "overlay_id": "caption:t26_tuyet_voi"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Bá khí.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "👑"
+        },
+        "background": {
+          "colors": [
+            "#ED213A",
+            "#93291E"
+          ]
+        },
+        "overlay_id": "caption:t26_ba_khi"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Nhiệm vụ hệ thống.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🎯"
+        },
+        "background": {
+          "colors": [
+            "#4776E6",
+            "#8E54E9"
+          ]
+        },
+        "overlay_id": "caption:t26_nhiem_vu"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Cổ điển, tôn trọng.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🏛️"
+        },
+        "background": {
+          "colors": [
+            "#232526",
+            "#414345"
+          ]
+        },
+        "overlay_id": "caption:t26_co_dien"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Đi làm công ty không? Em xin cho.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "💼"
+        },
+        "background": {
+          "colors": [
+            "#2C3E50",
+            "#4CA1AF"
+          ]
+        },
+        "overlay_id": "caption:t26_di_lam"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Cảnh báo có hát.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🎤"
+        },
+        "background": {
+          "colors": [
+            "#DA22FF",
+            "#9733EE"
+          ]
+        },
+        "overlay_id": "caption:t26_canh_bao_hat"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Dịch cabin.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🚡"
+        },
+        "background": {
+          "colors": [
+            "#F7971E",
+            "#FFD200"
+          ]
+        },
+        "overlay_id": "caption:t26_dich_cabin"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Khá niche.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🔍"
+        },
+        "background": {
+          "colors": [
+            "#6A3093",
+            "#A044FF"
+          ]
+        },
+        "overlay_id": "caption:t26_kha_niche"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Nếu cả đời không rực rỡ thì sao?",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "✨"
+        },
+        "background": {
+          "colors": [
+            "#FF9D00",
+            "#FFD700"
+          ]
+        },
+        "overlay_id": "caption:t26_neu_khong_ruc"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Takashimaya.",
+        "text_color": "#1A1A1A",
+        "icon": {
+          "type": "emoji",
+          "data": "🛍️"
+        },
+        "background": {
+          "colors": [
+            "#FDDB92",
+            "#D1FDFF"
+          ]
+        },
+        "overlay_id": "caption:t26_takashimaya"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Đúng nhận, sai cãi.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "⚖️"
+        },
+        "background": {
+          "colors": [
+            "#134E5E",
+            "#71B280"
+          ]
+        },
+        "overlay_id": "caption:t26_dung_nhan"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Công chúa phòng trọ.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "👸"
+        },
+        "background": {
+          "colors": [
+            "#FF758C",
+            "#FF7EB3"
+          ]
+        },
+        "overlay_id": "caption:t26_cong_chua"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Aura farming.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🌀"
+        },
+        "background": {
+          "colors": [
+            "#4A00E0",
+            "#8E2DE2"
+          ]
+        },
+        "overlay_id": "caption:t26_aura_farming"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Cộng điểm aura.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "⬆️"
+        },
+        "background": {
+          "colors": [
+            "#1D976C",
+            "#93F9B9"
+          ]
+        },
+        "overlay_id": "caption:t26_cong_aura"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Trừ điểm aura.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "⬇️"
+        },
+        "background": {
+          "colors": [
+            "#CB2D3E",
+            "#EF473A"
+          ]
+        },
+        "overlay_id": "caption:t26_tru_aura"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Cái tôi cao.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "📏"
+        },
+        "background": {
+          "colors": [
+            "#FC466B",
+            "#3F5EFB"
+          ]
+        },
+        "overlay_id": "caption:t26_cai_toi_cao"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Mỏ hỗn.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🫦"
+        },
+        "background": {
+          "colors": [
+            "#F953C6",
+            "#B91D73"
+          ]
+        },
+        "overlay_id": "caption:t26_mo_hon"
+      }
+    ]
+  },
+  {
+    "section": "💬 Trend 2025 Viral",
+    "items": [
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Anh em mình cứ thế thôi, hẹ hẹ hẹ.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🤝"
+        },
+        "background": {
+          "colors": [
+            "#1D976C",
+            "#93F9B9"
+          ]
+        },
+        "overlay_id": "caption:t25_anh_em"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Mời đoàn mình di chuyển lên núi giúp em.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "⛰️"
+        },
+        "background": {
+          "colors": [
+            "#134E5E",
+            "#71B280"
+          ]
+        },
+        "overlay_id": "caption:t25_len_nui"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Mọi thứ hóa điên với chồng ngày hôm nay.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🌀"
+        },
+        "background": {
+          "colors": [
+            "#6A3093",
+            "#A044FF"
+          ]
+        },
+        "overlay_id": "caption:t25_hoa_dien"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Hướng nội hết phần đời còn lại.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🐚"
+        },
+        "background": {
+          "colors": [
+            "#141E30",
+            "#243B55"
+          ]
+        },
+        "overlay_id": "caption:t25_huong_noi"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Flop quá thì ghi tên anh vào.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "📝"
+        },
+        "background": {
+          "colors": [
+            "#373B44",
+            "#4286F4"
+          ]
+        },
+        "overlay_id": "caption:t25_flop"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Ra đường em nể mình anh.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🛣️"
+        },
+        "background": {
+          "colors": [
+            "#F7971E",
+            "#FFD200"
+          ]
+        },
+        "overlay_id": "caption:t25_ra_duong_ne"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Thua Gia Cát Lượng mỗi cái quạt.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🪭"
+        },
+        "background": {
+          "colors": [
+            "#E65C00",
+            "#F9D423"
+          ]
+        },
+        "overlay_id": "caption:t25_gia_cat"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Cơm nước gì chưa người đẹp?",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🍚"
+        },
+        "background": {
+          "colors": [
+            "#FF758C",
+            "#FF7EB3"
+          ]
+        },
+        "overlay_id": "caption:t25_com_nuoc"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Em không có ước mơ hả?",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🌠"
+        },
+        "background": {
+          "colors": [
+            "#0F2027",
+            "#2C5364"
+          ]
+        },
+        "overlay_id": "caption:t25_uoc_mo"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Em dành thời gian cho em đi.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "⏳"
+        },
+        "background": {
+          "colors": [
+            "#2193B0",
+            "#6DD5ED"
+          ]
+        },
+        "overlay_id": "caption:t25_danh_tgian"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Đã làm gì đâu? Đã chạm vào đâu?",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🤷"
+        },
+        "background": {
+          "colors": [
+            "#FC5C7D",
+            "#6A82FB"
+          ]
+        },
+        "overlay_id": "caption:t25_cham_dau"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Ê khó nha, khó nha bro.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "😤"
+        },
+        "background": {
+          "colors": [
+            "#CB2D3E",
+            "#EF473A"
+          ]
+        },
+        "overlay_id": "caption:t25_kho_nha"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Chưa đủ wow.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "😐"
+        },
+        "background": {
+          "colors": [
+            "#606C88",
+            "#3F4C6B"
+          ]
+        },
+        "overlay_id": "caption:t25_chua_du_wow"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Đủ wow rồi đó.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🤩"
+        },
+        "background": {
+          "colors": [
+            "#F7971E",
+            "#FFD200"
+          ]
+        },
+        "overlay_id": "caption:t25_du_wow"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Đại đại đi.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🤌"
+        },
+        "background": {
+          "colors": [
+            "#DA22FF",
+            "#9733EE"
+          ]
+        },
+        "overlay_id": "caption:t25_dai_di"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Cạn phước.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "😵"
+        },
+        "background": {
+          "colors": [
+            "#ED213A",
+            "#93291E"
+          ]
+        },
+        "overlay_id": "caption:t25_can_phuoc"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Trí thông minh giản zị.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🧠"
+        },
+        "background": {
+          "colors": [
+            "#4A00E0",
+            "#8E2DE2"
+          ]
+        },
+        "overlay_id": "caption:t25_tri_thong_minh"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Im lặng đi Gopi.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🤐"
+        },
+        "background": {
+          "colors": [
+            "#232526",
+            "#414345"
+          ]
+        },
+        "overlay_id": "caption:t25_im_gopi"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Đọc số tài khoản đây.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "💳"
+        },
+        "background": {
+          "colors": [
+            "#1D976C",
+            "#93F9B9"
+          ]
+        },
+        "overlay_id": "caption:t25_doc_so_tk"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "+1 máy.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "📱"
+        },
+        "background": {
+          "colors": [
+            "#FC466B",
+            "#3F5EFB"
+          ]
+        },
+        "overlay_id": "caption:t25_plus1_may"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Bóc trúng sít rịt.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🎁"
+        },
+        "background": {
+          "colors": [
+            "#FF512F",
+            "#DD2476"
+          ]
+        },
+        "overlay_id": "caption:t25_boc_trung"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Kiếp nạn thứ 82.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🪷"
+        },
+        "background": {
+          "colors": [
+            "#E65C00",
+            "#F9D423"
+          ]
+        },
+        "overlay_id": "caption:t25_kiep_nan"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Thắng đời 1–0.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🏆"
+        },
+        "background": {
+          "colors": [
+            "#F7971E",
+            "#FFD200"
+          ]
+        },
+        "overlay_id": "caption:t25_thang_doi"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Thua đời 1–0.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "😭"
+        },
+        "background": {
+          "colors": [
+            "#141E30",
+            "#243B55"
+          ]
+        },
+        "overlay_id": "caption:t25_thua_doi"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Hên lắm mới xui được như vậy.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🎲"
+        },
+        "background": {
+          "colors": [
+            "#6A3093",
+            "#A044FF"
+          ]
+        },
+        "overlay_id": "caption:t25_hen_xui"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Mình xin phép ăn miếng to nhé.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "😋"
+        },
+        "background": {
+          "colors": [
+            "#E65C00",
+            "#F9D423"
+          ]
+        },
+        "overlay_id": "caption:t25_mieng_to"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Cũng cũng.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🤏"
+        },
+        "background": {
+          "colors": [
+            "#373B44",
+            "#4286F4"
+          ]
+        },
+        "overlay_id": "caption:t25_cung_cung"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Ê nha!",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "👋"
+        },
+        "background": {
+          "colors": [
+            "#FF9A9E",
+            "#FECFEF"
+          ]
+        },
+        "overlay_id": "caption:t25_e_nha"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Anh nhắc em.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "☝️"
+        },
+        "background": {
+          "colors": [
+            "#2C3E50",
+            "#4CA1AF"
+          ]
+        },
+        "overlay_id": "caption:t25_anh_nhac"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Nhìn điện ảnh.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🎬"
+        },
+        "background": {
+          "colors": [
+            "#0F2027",
+            "#203A43"
+          ]
+        },
+        "overlay_id": "caption:t25_nhin_dien_anh"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Flex chỉ là vô tình.",
+        "text_color": "#1A1A1A",
+        "icon": {
+          "type": "emoji",
+          "data": "💅"
+        },
+        "background": {
+          "colors": [
+            "#FDDB92",
+            "#D1FDFF"
+          ]
+        },
+        "overlay_id": "caption:t25_flex_vo_tinh"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Ở ngay trung tâm quận 1.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "📍"
+        },
+        "background": {
+          "colors": [
+            "#FC466B",
+            "#3F5EFB"
+          ]
+        },
+        "overlay_id": "caption:t25_trung_tam_q1"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Giỡn vậy có nên không trời?",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🤦"
+        },
+        "background": {
+          "colors": [
+            "#CB2D3E",
+            "#EF473A"
+          ]
+        },
+        "overlay_id": "caption:t25_gion_vay"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Vô chùa không biết lạy ai.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🙏"
+        },
+        "background": {
+          "colors": [
+            "#F7971E",
+            "#FFD200"
+          ]
+        },
+        "overlay_id": "caption:t25_vo_chua"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Thiếu cái áo cà sa là thành Phật.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🪷"
+        },
+        "background": {
+          "colors": [
+            "#DA22FF",
+            "#9733EE"
+          ]
+        },
+        "overlay_id": "caption:t25_thieu_ao"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Đoán vội…",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🤔"
+        },
+        "background": {
+          "colors": [
+            "#355C7D",
+            "#6C5B7B"
+          ]
+        },
+        "overlay_id": "caption:t25_doan_voi"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Khổ nhất thế giới.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "😩"
+        },
+        "background": {
+          "colors": [
+            "#141E30",
+            "#243B55"
+          ]
+        },
+        "overlay_id": "caption:t25_kho_nhat"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Các mom ơi!",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🙋"
+        },
+        "background": {
+          "colors": [
+            "#FF758C",
+            "#FF7EB3"
+          ]
+        },
+        "overlay_id": "caption:t25_cac_mom"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Fen ơi!",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "📢"
+        },
+        "background": {
+          "colors": [
+            "#F953C6",
+            "#B91D73"
+          ]
+        },
+        "overlay_id": "caption:t25_fen_oi"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Mùa thu Hà Nội.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🍂"
+        },
+        "background": {
+          "colors": [
+            "#D38312",
+            "#A83279"
+          ]
+        },
+        "overlay_id": "caption:t25_mua_thu_hn"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Chào sếp ạ!",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🫡"
+        },
+        "background": {
+          "colors": [
+            "#2C3E50",
+            "#4CA1AF"
+          ]
+        },
+        "overlay_id": "caption:t25_chao_sep"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Xin lỗi ạ!",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🙇"
+        },
+        "background": {
+          "colors": [
+            "#606C88",
+            "#3F4C6B"
+          ]
+        },
+        "overlay_id": "caption:t25_xin_loi_a"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Đây là trách nhiệm của em.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "💪"
+        },
+        "background": {
+          "colors": [
+            "#4776E6",
+            "#8E54E9"
+          ]
+        },
+        "overlay_id": "caption:t25_trach_nhiem"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Cảm ơn sếp!",
+        "text_color": "#1A1A1A",
+        "icon": {
+          "type": "emoji",
+          "data": "🌸"
+        },
+        "background": {
+          "colors": [
+            "#FDDB92",
+            "#D1FDFF"
+          ]
+        },
+        "overlay_id": "caption:t25_cam_on_sep"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Bớt ảo tưởng đi má.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "💊"
+        },
+        "background": {
+          "colors": [
+            "#E65C00",
+            "#F9D423"
+          ]
+        },
+        "overlay_id": "caption:t25_bot_ao_tuong"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Giờ đưa 4 tỷ, kêu biến, biến không?",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "💰"
+        },
+        "background": {
+          "colors": [
+            "#1D976C",
+            "#93F9B9"
+          ]
+        },
+        "overlay_id": "caption:t25_4_ty"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Xin lỗi bà nha, miệng tui hơi giãn.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🫢"
+        },
+        "background": {
+          "colors": [
+            "#FC5C7D",
+            "#6A82FB"
+          ]
+        },
+        "overlay_id": "caption:t25_mieng_gian"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Đờ Mờ Hờ.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "😑"
+        },
+        "background": {
+          "colors": [
+            "#232526",
+            "#414345"
+          ]
+        },
+        "overlay_id": "caption:t25_dmh"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Thua nhà vua mỗi cái ngai vàng.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "👑"
+        },
+        "background": {
+          "colors": [
+            "#F7971E",
+            "#FFD200"
+          ]
+        },
+        "overlay_id": "caption:t25_thua_vua"
+      }
+    ]
+  },
+  {
+    "section": "😂 Meme & Cửa Miệng",
+    "items": [
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Sao mình phải trả lời bạn?",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🙄"
+        },
+        "background": {
+          "colors": [
+            "#373B44",
+            "#4286F4"
+          ]
+        },
+        "overlay_id": "caption:mm_sao_tra_loi"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Nhà bao việc.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🏠"
+        },
+        "background": {
+          "colors": [
+            "#134E5E",
+            "#71B280"
+          ]
+        },
+        "overlay_id": "caption:mm_nha_bao_viec"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Hay ra dẻ quá à!",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "😂"
+        },
+        "background": {
+          "colors": [
+            "#F7971E",
+            "#FFD200"
+          ]
+        },
+        "overlay_id": "caption:mm_hay_ra_de"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Ô dề.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "😮"
+        },
+        "background": {
+          "colors": [
+            "#FC466B",
+            "#3F5EFB"
+          ]
+        },
+        "overlay_id": "caption:mm_o_de"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Ét ô ét!",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🚨"
+        },
+        "background": {
+          "colors": [
+            "#FF0844",
+            "#FFB199"
+          ]
+        },
+        "overlay_id": "caption:mm_et_o_et"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Chằm Zn.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "⚗️"
+        },
+        "background": {
+          "colors": [
+            "#4A00E0",
+            "#8E2DE2"
+          ]
+        },
+        "overlay_id": "caption:mm_cham_zn"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "U là trời.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "😱"
+        },
+        "background": {
+          "colors": [
+            "#ED213A",
+            "#93291E"
+          ]
+        },
+        "overlay_id": "caption:mm_u_la_troi"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Trời ơi tin được không?",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🤯"
+        },
+        "background": {
+          "colors": [
+            "#DA22FF",
+            "#9733EE"
+          ]
+        },
+        "overlay_id": "caption:mm_troi_oi"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Mãi mận, mãi keo.",
+        "text_color": "#1A1A1A",
+        "icon": {
+          "type": "emoji",
+          "data": "🍑"
+        },
+        "background": {
+          "colors": [
+            "#FDDB92",
+            "#D1FDFF"
+          ]
+        },
+        "overlay_id": "caption:mm_mai_man"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Mlem mlem.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "😋"
+        },
+        "background": {
+          "colors": [
+            "#FF758C",
+            "#FF7EB3"
+          ]
+        },
+        "overlay_id": "caption:mm_mlem"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Còn cái nịt.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "💀"
+        },
+        "background": {
+          "colors": [
+            "#232526",
+            "#414345"
+          ]
+        },
+        "overlay_id": "caption:mm_con_nit"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Giả trân.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🎭"
+        },
+        "background": {
+          "colors": [
+            "#6A3093",
+            "#A044FF"
+          ]
+        },
+        "overlay_id": "caption:mm_gia_tran"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Xu cà na.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🥜"
+        },
+        "background": {
+          "colors": [
+            "#D38312",
+            "#A83279"
+          ]
+        },
+        "overlay_id": "caption:mm_xu_ca_na"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Dảk dảk, bủh bủh.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🐸"
+        },
+        "background": {
+          "colors": [
+            "#11998E",
+            "#38EF7D"
+          ]
+        },
+        "overlay_id": "caption:mm_dak_buh"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Không hề giả trân.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🫡"
+        },
+        "background": {
+          "colors": [
+            "#373B44",
+            "#4286F4"
+          ]
+        },
+        "overlay_id": "caption:mm_khong_gia_tran"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Tới công chuyện luôn.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🎯"
+        },
+        "background": {
+          "colors": [
+            "#FC466B",
+            "#3F5EFB"
+          ]
+        },
+        "overlay_id": "caption:mm_toi_cv"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Không phải dạng vừa đâu.",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "💪"
+        },
+        "background": {
+          "colors": [
+            "#CB2D3E",
+            "#EF473A"
+          ]
+        },
+        "overlay_id": "caption:mm_khong_vua"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Chị hiểu hông?",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "👀"
+        },
+        "background": {
+          "colors": [
+            "#F953C6",
+            "#B91D73"
+          ]
+        },
+        "overlay_id": "caption:mm_chi_hieu"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Ủa alo?",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "📞"
+        },
+        "background": {
+          "colors": [
+            "#59C173",
+            "#A17FE0"
+          ]
+        },
+        "overlay_id": "caption:mm_ua_alo"
+      },
+      {
+        "type": "static_content",
+        "max_lines": 1,
+        "text": "Quá trời, quá đất!",
+        "text_color": "#FFFFFF",
+        "icon": {
+          "type": "emoji",
+          "data": "🌍"
+        },
+        "background": {
+          "colors": [
+            "#1FA2FF",
+            "#12D8FA"
+          ]
+        },
+        "overlay_id": "caption:mm_qua_troi_dat"
+      }
+    ]
+  }
+]
