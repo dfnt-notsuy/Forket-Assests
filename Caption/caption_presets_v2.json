@@ -21,7 +21,7 @@
         "background": {
           "image": {
             "type": "image",
-            "source": "remote",
+            "source": "url",
             "data": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/Caption/gifs/capbg_snow.gif"
           },
           "colors": [
@@ -50,7 +50,7 @@
         "background": {
           "image": {
             "type": "image",
-            "source": "remote",
+            "source": "url",
             "data": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/Caption/gifs/capbg_rain.gif"
           },
           "colors": [
@@ -79,7 +79,7 @@
         "background": {
           "image": {
             "type": "image",
-            "source": "remote",
+            "source": "url",
             "data": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/Caption/gifs/capbg_sakura.gif"
           },
           "colors": [
@@ -108,7 +108,7 @@
         "background": {
           "image": {
             "type": "image",
-            "source": "remote",
+            "source": "url",
             "data": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/Caption/gifs/capbg_music.gif"
           },
           "colors": [
@@ -137,7 +137,7 @@
         "background": {
           "image": {
             "type": "image",
-            "source": "remote",
+            "source": "url",
             "data": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/Caption/gifs/capbg_fireworks.gif"
           },
           "colors": [
@@ -166,7 +166,7 @@
         "background": {
           "image": {
             "type": "image",
-            "source": "remote",
+            "source": "url",
             "data": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/Caption/gifs/capbg_hearts.gif"
           },
           "colors": [
@@ -195,7 +195,7 @@
         "background": {
           "image": {
             "type": "image",
-            "source": "remote",
+            "source": "url",
             "data": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/Caption/gifs/capbg_stars.gif"
           },
           "colors": [
@@ -224,7 +224,7 @@
         "background": {
           "image": {
             "type": "image",
-            "source": "remote",
+            "source": "url",
             "data": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/Caption/gifs/capbg_confetti.gif"
           },
           "colors": [
@@ -253,7 +253,7 @@
         "background": {
           "image": {
             "type": "image",
-            "source": "remote",
+            "source": "url",
             "data": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/Caption/gifs/capbg_aurora.gif"
           },
           "colors": [
@@ -291,7 +291,7 @@
         "background": {
           "image": {
             "type": "image",
-            "source": "remote",
+            "source": "url",
             "data": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/Caption/images/capbg_chill_sunset.jpg"
           },
           "colors": [
@@ -320,7 +320,7 @@
         "background": {
           "image": {
             "type": "image",
-            "source": "remote",
+            "source": "url",
             "data": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/Caption/images/capbg_chill_ocean.jpg"
           },
           "colors": [
@@ -349,7 +349,7 @@
         "background": {
           "image": {
             "type": "image",
-            "source": "remote",
+            "source": "url",
             "data": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/Caption/images/capbg_chill_night.jpg"
           },
           "colors": [
@@ -378,7 +378,7 @@
         "background": {
           "image": {
             "type": "image",
-            "source": "remote",
+            "source": "url",
             "data": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/Caption/images/capbg_chill_pastel.jpg"
           },
           "colors": [
@@ -407,7 +407,7 @@
         "background": {
           "image": {
             "type": "image",
-            "source": "remote",
+            "source": "url",
             "data": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/Caption/images/capbg_chill_mint.jpg"
           },
           "colors": [
