@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "frame_count": 88,
+  "frame_count": 84,
   "frame_sections": {
     "9101": {
       "section_id": 9101,
@@ -743,7 +743,7 @@
         },
         "mod_sf_photobooth_cute": {
           "frame_id": "mod_sf_photobooth_cute",
-          "name": "Photobooth Cute",
+          "name": "Khung Cute Ngọt Ngào",
           "section_id": 9106,
           "order_id": 18,
           "frame_width_px": 960,
@@ -858,27 +858,6 @@
           "frame_width_px": 1254,
           "frame_height_px": 1254,
           "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/single-frame-20261129-024809-approved-v3.png.enc"
-        },
-        "mod_sf_photobooth_1": {
-          "frame_id": "mod_sf_photobooth_1",
-          "name": "Polaroid 1 Ảnh",
-          "section_id": 9107,
-          "order_id": 11,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/mod_sf_photobooth_1.png.enc",
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.04895,
-              "top": 0.04895,
-              "right": 0.95105,
-              "bottom": 0.79165,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ],
-          "bg_color": "#121214"
         }
       }
     },
@@ -896,80 +875,11 @@
           "frame_height_px": 960,
           "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/mod_sf_frame_stk_nodns_cutout_hearts.png.enc"
         },
-        "mod_sf_scrapbook_tu_hong": {
-          "frame_id": "mod_sf_scrapbook_tu_hong",
-          "name": "Khung Scrapbook Tủ Hồng",
-          "section_id": 9108,
-          "order_id": 2,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/mod_sf_scrapbook_tu_hong.png.enc",
-          "photo_windows": [
-            {
-              "index": 0,
-              "x_px": 83,
-              "y_px": 143,
-              "width_px": 338,
-              "height_px": 351,
-              "left": 0.08615839,
-              "top": 0.14868102,
-              "right": 0.43838604,
-              "bottom": 0.51455115,
-              "width": 0.35222766,
-              "height": 0.36587013,
-              "shape": "rectangle",
-              "corner_radius_px": 0,
-              "rot": -9.91
-            },
-            {
-              "index": 1,
-              "x_px": 649,
-              "y_px": 76,
-              "width_px": 278,
-              "height_px": 213,
-              "left": 0.6762091,
-              "top": 0.07928569,
-              "right": 0.96630799,
-              "bottom": 0.30162464,
-              "width": 0.29009889,
-              "height": 0.22233895,
-              "shape": "rectangle",
-              "corner_radius_px": 0,
-              "rot": -8.19
-            },
-            {
-              "index": 2,
-              "x_px": 454,
-              "y_px": 380,
-              "width_px": 357,
-              "height_px": 377,
-              "left": 0.47257565,
-              "top": 0.39590039,
-              "right": 0.84454789,
-              "bottom": 0.78880165,
-              "width": 0.37197224,
-              "height": 0.39290126,
-              "shape": "rectangle",
-              "corner_radius_px": 0,
-              "rot": 8.72
-            }
-          ],
-          "bg_color": "#121214"
-        },
-        "mod_sf_spotify_lyric": {
-          "frame_id": "mod_sf_spotify_lyric",
-          "name": "Khung Spotify Lyrics",
-          "section_id": 9108,
-          "order_id": 3,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/mod_sf_spotify_lyric.png.enc"
-        },
         "mod_sf_khung_vintage": {
           "frame_id": "mod_sf_khung_vintage",
           "name": "Khung Vintage Cổ Điển",
           "section_id": 9108,
-          "order_id": 4,
+          "order_id": 2,
           "frame_width_px": 960,
           "frame_height_px": 960,
           "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/mod_sf_khung_vintage.png.enc",
@@ -997,7 +907,7 @@
           "frame_id": "mod_sf_locket_blue_mvw9kfxu",
           "name": "Locket Blue",
           "section_id": 9108,
-          "order_id": 5,
+          "order_id": 3,
           "frame_width_px": 960,
           "frame_height_px": 960,
           "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/mod_sf_locket_blue_mvw9kfxu.png.enc"
@@ -1006,36 +916,16 @@
           "frame_id": "mod_sf_cmt_locket",
           "name": "Locket Việt Nam",
           "section_id": 9108,
-          "order_id": 6,
+          "order_id": 4,
           "frame_width_px": 960,
           "frame_height_px": 960,
           "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/mod_sf_cmt_locket.png.enc"
-        },
-        "mod_sf_may_anh_cute": {
-          "frame_id": "mod_sf_may_anh_cute",
-          "name": "Máy Ảnh Cute Nơ Hồng",
-          "section_id": 9108,
-          "order_id": 7,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/mod_sf_may_anh_cute.png.enc",
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.124,
-              "top": 0.2073,
-              "right": 0.6938,
-              "bottom": 0.9323,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ]
         },
         "mod_sf_may_anh_y2k": {
           "frame_id": "mod_sf_may_anh_y2k",
           "name": "Máy Ảnh Y2K Sony",
           "section_id": 9108,
-          "order_id": 8,
+          "order_id": 5,
           "frame_width_px": 960,
           "frame_height_px": 960,
           "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/mod_sf_may_anh_y2k.png.enc",
@@ -1055,19 +945,31 @@
           "frame_id": "mod_sf_sticker_b_nh_lu_n_minh_tu",
           "name": "Trend Tíc Tóc",
           "section_id": 9108,
-          "order_id": 9,
+          "order_id": 6,
           "frame_width_px": 960,
           "frame_height_px": 960,
           "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/mod_sf_sticker_b_nh_lu_n_minh_tu.png.enc"
         },
-        "mod_sf_photobooth_spotify_mvyy2chu": {
-          "frame_id": "mod_sf_photobooth_spotify_mvyy2chu",
-          "name": "Khung Spotify",
+        "mod_sf_photobooth_1": {
+          "frame_id": "mod_sf_photobooth_1",
+          "name": "Polaroid 1 Ảnh",
           "section_id": 9108,
-          "order_id": 10,
+          "order_id": 7,
           "frame_width_px": 960,
           "frame_height_px": 960,
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/mod_sf_photobooth_spotify_mvyy2chu.png.enc"
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/mod_sf_photobooth_1.png.enc",
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.04895,
+              "top": 0.04895,
+              "right": 0.95105,
+              "bottom": 0.79165,
+              "shape": "rounded",
+              "rot": 0.0
+            }
+          ],
+          "bg_color": "#121214"
         }
       }
     }

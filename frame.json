@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source_page": "https://photo.freehihi.com/frames",
-  "frame_count": 193,
+  "frame_count": 194,
   "square_output_count": 159,
   "app_sample_count": 5,
   "frame_sections": {
@@ -8426,6 +8426,73 @@
           ],
           "image_path": "frames/photobooth-mod/mod_pb_frame_locket_cua_to_mvtvvya8.png",
           "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_frame_locket_cua_to_mvtvvya8.png.enc"
+        },
+        "mod_pb_scrapbook_tu_hong": {
+          "frame_id": "mod_pb_scrapbook_tu_hong",
+          "source_frame_id": null,
+          "section_id": 13,
+          "section_name": "Frame Amazing ⭐️",
+          "order_id": 50,
+          "name": "Khung Scrapbook Tủ Hồng",
+          "topic": "Frame Amazing ⭐️",
+          "layout_id": "custom",
+          "layout_label": "3×1",
+          "variant": "mod_photobooth",
+          "requires_gold": true,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "photo_count": 3,
+          "photo_windows": [
+            {
+              "index": 0,
+              "x_px": 83,
+              "y_px": 143,
+              "width_px": 338,
+              "height_px": 351,
+              "left": 0.08615839,
+              "top": 0.14868102,
+              "right": 0.43838604,
+              "bottom": 0.51455115,
+              "width": 0.35222766,
+              "height": 0.36587013,
+              "shape": "rectangle",
+              "corner_radius_px": 0,
+              "rot": -9.91
+            },
+            {
+              "index": 1,
+              "x_px": 649,
+              "y_px": 76,
+              "width_px": 278,
+              "height_px": 213,
+              "left": 0.6762091,
+              "top": 0.07928569,
+              "right": 0.96630799,
+              "bottom": 0.30162464,
+              "width": 0.29009889,
+              "height": 0.22233895,
+              "shape": "rectangle",
+              "corner_radius_px": 0,
+              "rot": -8.19
+            },
+            {
+              "index": 2,
+              "x_px": 454,
+              "y_px": 380,
+              "width_px": 357,
+              "height_px": 377,
+              "left": 0.47257565,
+              "top": 0.39590039,
+              "right": 0.84454789,
+              "bottom": 0.78880165,
+              "width": 0.37197224,
+              "height": 0.39290126,
+              "shape": "rectangle",
+              "corner_radius_px": 0,
+              "rot": 8.72
+            }
+          ],
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_scrapbook_tu_hong.png.enc"
         }
       }
     },
