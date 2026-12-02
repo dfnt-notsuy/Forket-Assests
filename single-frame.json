@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "frame_count": 85,
+  "frame_count": 88,
   "frame_sections": {
     "9101": {
       "section_id": 9101,
@@ -65,14 +65,22 @@
           "photo_windows": [
             {
               "index": 0,
-              "left": 0.175,
-              "top": 0.0281,
-              "right": 0.9302,
-              "bottom": 0.7031,
-              "shape": "rounded",
-              "rot": 0.0
+              "x_px": 218,
+              "y_px": 79,
+              "width_px": 609,
+              "height_px": 601,
+              "left": 0.22674014,
+              "top": 0.08182599,
+              "right": 0.86145744,
+              "bottom": 0.70774368,
+              "width": 0.63471731,
+              "height": 0.62591769,
+              "shape": "rectangle",
+              "corner_radius_px": 0,
+              "rot": 12.91
             }
-          ]
+          ],
+          "bg_color": "#121214"
         },
         "mod_sf_cua_so_meo_tet": {
           "frame_id": "mod_sf_cua_so_meo_tet",
@@ -85,14 +93,22 @@
           "photo_windows": [
             {
               "index": 0,
-              "left": 0.20725,
-              "top": 0.0427,
-              "right": 0.88435,
-              "bottom": 0.8885,
-              "shape": "rounded",
+              "x_px": 207,
+              "y_px": 49,
+              "width_px": 634,
+              "height_px": 796,
+              "left": 0.215625,
+              "top": 0.05104167,
+              "right": 0.87604167,
+              "bottom": 0.88020833,
+              "width": 0.66041667,
+              "height": 0.82916667,
+              "shape": "rectangle",
+              "corner_radius_px": 0,
               "rot": 0.0
             }
-          ]
+          ],
+          "bg_color": "#121214"
         },
         "mod_sf_stk_tet_mai": {
           "frame_id": "mod_sf_stk_tet_mai",
@@ -154,14 +170,22 @@
           "photo_windows": [
             {
               "index": 0,
-              "left": 0.17505,
-              "top": 0.0552,
-              "right": 0.96355,
-              "bottom": 0.9646,
-              "shape": "rounded",
-              "rot": 0.0
+              "x_px": 225,
+              "y_px": 79,
+              "width_px": 702,
+              "height_px": 830,
+              "left": 0.23447514,
+              "top": 0.08257809,
+              "right": 0.9652319,
+              "bottom": 0.94683819,
+              "width": 0.73075676,
+              "height": 0.8642601,
+              "shape": "rectangle",
+              "corner_radius_px": 0,
+              "rot": -9.57
             }
-          ]
+          ],
+          "bg_color": "#121214"
         },
         "mod_sf_dau_lan_tet": {
           "frame_id": "mod_sf_dau_lan_tet",
@@ -303,18 +327,7 @@
           "order_id": 1,
           "frame_width_px": 960,
           "frame_height_px": 960,
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/mod_sf_frame_stk_nodns_polaroid_retro.png.enc",
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.13955,
-              "top": 0.1771,
-              "right": 0.83125,
-              "bottom": 0.8125,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ]
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/mod_sf_frame_stk_nodns_polaroid_retro.png.enc"
         },
         "mod_sf_frame_stk_nodns_cutout_rainbow": {
           "frame_id": "mod_sf_frame_stk_nodns_cutout_rainbow",
@@ -323,18 +336,7 @@
           "order_id": 2,
           "frame_width_px": 960,
           "frame_height_px": 960,
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/mod_sf_frame_stk_nodns_cutout_rainbow.png.enc",
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.11765,
-              "top": 0.1687,
-              "right": 0.88435,
-              "bottom": 0.8937,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ]
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/mod_sf_frame_stk_nodns_cutout_rainbow.png.enc"
         },
         "mod_sf_stk_nodns_hellokitty_shinchan": {
           "frame_id": "mod_sf_stk_nodns_hellokitty_shinchan",
@@ -343,18 +345,7 @@
           "order_id": 3,
           "frame_width_px": 960,
           "frame_height_px": 960,
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/mod_sf_stk_nodns_hellokitty_shinchan.png.enc",
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.076,
-              "top": 0.08755,
-              "right": 0.9208,
-              "bottom": 0.90105,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ]
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/mod_sf_stk_nodns_hellokitty_shinchan.png.enc"
         },
         "mod_sf_frame_stk_nodns_polaroid_cream": {
           "frame_id": "mod_sf_frame_stk_nodns_polaroid_cream",
@@ -363,18 +354,7 @@
           "order_id": 4,
           "frame_width_px": 960,
           "frame_height_px": 960,
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/mod_sf_frame_stk_nodns_polaroid_cream.png.enc",
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.09475,
-              "top": 0.06985,
-              "right": 0.90105,
-              "bottom": 0.94795,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ]
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/mod_sf_frame_stk_nodns_polaroid_cream.png.enc"
         },
         "mod_sf_frame_stk_nodns_shinchan_rainbow": {
           "frame_id": "mod_sf_frame_stk_nodns_shinchan_rainbow",
@@ -383,18 +363,7 @@
           "order_id": 5,
           "frame_width_px": 960,
           "frame_height_px": 960,
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/mod_sf_frame_stk_nodns_shinchan_rainbow.png.enc",
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.075,
-              "top": 0.03545,
-              "right": 0.9208,
-              "bottom": 0.95315,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ]
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/mod_sf_frame_stk_nodns_shinchan_rainbow.png.enc"
         },
         "khung-1-img-0182": {
           "frame_id": "khung-1-img-0182",
@@ -615,18 +584,7 @@
           "order_id": 1,
           "frame_width_px": 960,
           "frame_height_px": 960,
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/mod_sf_stk_nodns_piggy_pastel.png.enc",
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.03755,
-              "top": 0.09785,
-              "right": 0.97085,
-              "bottom": 0.95935,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ]
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/mod_sf_stk_nodns_piggy_pastel.png.enc"
         },
         "mod_sf_stk_nodns_pastel_rainbow": {
           "frame_id": "mod_sf_stk_nodns_pastel_rainbow",
@@ -653,18 +611,7 @@
           "order_id": 4,
           "frame_width_px": 960,
           "frame_height_px": 960,
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/mod_sf_stk_nodns_banana.png.enc",
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.06875,
-              "top": 0.12285,
-              "right": 0.94165,
-              "bottom": 0.95415,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ]
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/mod_sf_stk_nodns_banana.png.enc"
         },
         "mod_sf_stk_nodns_pink_bunny": {
           "frame_id": "mod_sf_stk_nodns_pink_bunny",
@@ -673,18 +620,7 @@
           "order_id": 5,
           "frame_width_px": 960,
           "frame_height_px": 960,
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/mod_sf_stk_nodns_pink_bunny.png.enc",
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.07815,
-              "top": 0.12185,
-              "right": 0.92605,
-              "bottom": 0.95415,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ]
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/mod_sf_stk_nodns_pink_bunny.png.enc"
         },
         "mod_sf_khung_anh_o_kitty_v_sao": {
           "frame_id": "mod_sf_khung_anh_o_kitty_v_sao",
@@ -804,6 +740,27 @@
           "frame_width_px": 1254,
           "frame_height_px": 1254,
           "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/single-frame-20261129-022353-square-v2.png.enc"
+        },
+        "mod_sf_photobooth_cute": {
+          "frame_id": "mod_sf_photobooth_cute",
+          "name": "Photobooth Cute",
+          "section_id": 9106,
+          "order_id": 18,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/mod_sf_photobooth_cute.png.enc",
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.13125,
+              "top": 0.13125,
+              "right": 0.86875,
+              "bottom": 0.86875,
+              "shape": "rounded",
+              "rot": 0.0
+            }
+          ],
+          "bg_color": "#121214"
         }
       }
     },
@@ -901,6 +858,27 @@
           "frame_width_px": 1254,
           "frame_height_px": 1254,
           "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/single-frame-20261129-024809-approved-v3.png.enc"
+        },
+        "mod_sf_photobooth_1": {
+          "frame_id": "mod_sf_photobooth_1",
+          "name": "Polaroid 1 Ảnh",
+          "section_id": 9107,
+          "order_id": 11,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/mod_sf_photobooth_1.png.enc",
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.04895,
+              "top": 0.04895,
+              "right": 0.95105,
+              "bottom": 0.79165,
+              "shape": "rounded",
+              "rot": 0.0
+            }
+          ],
+          "bg_color": "#121214"
         }
       }
     },
@@ -916,18 +894,7 @@
           "order_id": 1,
           "frame_width_px": 960,
           "frame_height_px": 960,
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/mod_sf_frame_stk_nodns_cutout_hearts.png.enc",
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.00935,
-              "top": 0.0781,
-              "right": 0.99065,
-              "bottom": 0.8771,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ]
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/mod_sf_frame_stk_nodns_cutout_hearts.png.enc"
         },
         "mod_sf_scrapbook_tu_hong": {
           "frame_id": "mod_sf_scrapbook_tu_hong",
@@ -940,32 +907,54 @@
           "photo_windows": [
             {
               "index": 0,
-              "left": 0.08975,
-              "top": 0.15225,
-              "right": 0.43505,
-              "bottom": 0.51115,
-              "shape": "rounded",
-              "rot": -9.9
+              "x_px": 83,
+              "y_px": 143,
+              "width_px": 338,
+              "height_px": 351,
+              "left": 0.08615839,
+              "top": 0.14868102,
+              "right": 0.43838604,
+              "bottom": 0.51455115,
+              "width": 0.35222766,
+              "height": 0.36587013,
+              "shape": "rectangle",
+              "corner_radius_px": 0,
+              "rot": -9.91
             },
             {
               "index": 1,
-              "left": 0.4761,
-              "top": 0.3991,
-              "right": 0.8413,
-              "bottom": 0.7859,
-              "shape": "rounded",
-              "rot": 8.8
+              "x_px": 649,
+              "y_px": 76,
+              "width_px": 278,
+              "height_px": 213,
+              "left": 0.6762091,
+              "top": 0.07928569,
+              "right": 0.96630799,
+              "bottom": 0.30162464,
+              "width": 0.29009889,
+              "height": 0.22233895,
+              "shape": "rectangle",
+              "corner_radius_px": 0,
+              "rot": -8.19
             },
             {
               "index": 2,
-              "left": 0.67945,
-              "top": 0.08295,
-              "right": 0.96335,
-              "bottom": 0.29825,
-              "shape": "rounded",
-              "rot": -8.2
+              "x_px": 454,
+              "y_px": 380,
+              "width_px": 357,
+              "height_px": 377,
+              "left": 0.47257565,
+              "top": 0.39590039,
+              "right": 0.84454789,
+              "bottom": 0.78880165,
+              "width": 0.37197224,
+              "height": 0.39290126,
+              "shape": "rectangle",
+              "corner_radius_px": 0,
+              "rot": 8.72
             }
-          ]
+          ],
+          "bg_color": "#121214"
         },
         "mod_sf_spotify_lyric": {
           "frame_id": "mod_sf_spotify_lyric",
@@ -987,14 +976,22 @@
           "photo_windows": [
             {
               "index": 0,
-              "left": 0.2479,
-              "top": 0.13435,
-              "right": 0.8239,
-              "bottom": 0.82605,
-              "shape": "rounded",
-              "rot": 0.0
+              "x_px": 293,
+              "y_px": 173,
+              "width_px": 482,
+              "height_px": 584,
+              "left": 0.30571756,
+              "top": 0.18056091,
+              "right": 0.80831162,
+              "bottom": 0.78845561,
+              "width": 0.50259406,
+              "height": 0.60789471,
+              "shape": "rectangle",
+              "corner_radius_px": 0,
+              "rot": -10.44
             }
-          ]
+          ],
+          "bg_color": "#121214"
         },
         "mod_sf_locket_blue_mvw9kfxu": {
           "frame_id": "mod_sf_locket_blue_mvw9kfxu",
@@ -1062,6 +1059,15 @@
           "frame_width_px": 960,
           "frame_height_px": 960,
           "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/mod_sf_sticker_b_nh_lu_n_minh_tu.png.enc"
+        },
+        "mod_sf_photobooth_spotify_mvyy2chu": {
+          "frame_id": "mod_sf_photobooth_spotify_mvyy2chu",
+          "name": "Khung Spotify",
+          "section_id": 9108,
+          "order_id": 10,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/single-frame/mod_sf_photobooth_spotify_mvyy2chu.png.enc"
         }
       }
     }
