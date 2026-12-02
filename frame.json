@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source_page": "https://photo.freehihi.com/frames",
-  "frame_count": 199,
+  "frame_count": 196,
   "square_output_count": 159,
   "app_sample_count": 5,
   "frame_sections": {
@@ -2002,6 +2002,526 @@
           "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/frame-cartoon/0634-mickey2.png.enc",
           "source_filename": "0634_mickey2_6a6cda2b14c8b.png",
           "source_page": "https://photo.freehihi.com/frames"
+        },
+        "mod_pb_photobooth_manga": {
+          "frame_id": "mod_pb_photobooth_manga",
+          "section_id": 10,
+          "section_name": "Frame Cartoon",
+          "order_id": 16,
+          "name": "Manga Photobooth 4 Ô",
+          "layout_id": "custom",
+          "requires_gold": true,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "photo_count": 4,
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.1452,
+              "top": 0.1284,
+              "right": 0.4964,
+              "bottom": 0.4882,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 1,
+              "left": 0.50325,
+              "top": 0.1284,
+              "right": 0.88015,
+              "bottom": 0.4882,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 2,
+              "left": 0.1283,
+              "top": 0.4869,
+              "right": 0.4967,
+              "bottom": 0.8381,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 3,
+              "left": 0.50325,
+              "top": 0.48715,
+              "right": 0.88015,
+              "bottom": 0.82125,
+              "shape": "rounded",
+              "rot": 0.0
+            }
+          ],
+          "image_path": "frames/photobooth-mod/mod_pb_photobooth_manga.png",
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_manga.png.enc"
+        },
+        "mod_pb_photobooth_ghibli": {
+          "frame_id": "mod_pb_photobooth_ghibli",
+          "section_id": 10,
+          "section_name": "Frame Cartoon",
+          "order_id": 17,
+          "name": "Ghibli Photobooth 4 Ô",
+          "layout_id": "custom",
+          "requires_gold": true,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "photo_count": 4,
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.17035,
+              "top": 0.1212,
+              "right": 0.51725,
+              "bottom": 0.3996,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 1,
+              "left": 0.52395,
+              "top": 0.1212,
+              "right": 0.90945,
+              "bottom": 0.3996,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 2,
+              "left": 0.17035,
+              "top": 0.4207,
+              "right": 0.51725,
+              "bottom": 0.7377,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 3,
+              "left": 0.52445,
+              "top": 0.4207,
+              "right": 0.86715,
+              "bottom": 0.7377,
+              "shape": "rounded",
+              "rot": 0.0
+            }
+          ],
+          "image_path": "frames/photobooth-mod/mod_pb_photobooth_ghibli.png",
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_ghibli.png.enc"
+        },
+        "mod_pb_photobooth_naruto_4_o": {
+          "frame_id": "mod_pb_photobooth_naruto_4_o",
+          "section_id": 10,
+          "section_name": "Frame Cartoon",
+          "order_id": 18,
+          "name": "Naruto 4 Ô",
+          "layout_id": "custom",
+          "requires_gold": true,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "photo_count": 4,
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.09895,
+              "top": 0.09895,
+              "right": 0.48445,
+              "bottom": 0.48445,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 1,
+              "left": 0.5155,
+              "top": 0.09895,
+              "right": 0.9053,
+              "bottom": 0.48445,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 2,
+              "left": 0.09895,
+              "top": 0.5155,
+              "right": 0.48445,
+              "bottom": 0.9053,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 3,
+              "left": 0.5155,
+              "top": 0.5155,
+              "right": 0.9053,
+              "bottom": 0.9053,
+              "shape": "rounded",
+              "rot": 0.0
+            }
+          ],
+          "image_path": "frames/photobooth-mod/mod_pb_photobooth_naruto_4_o.png",
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_naruto_4_o.png.enc"
+        },
+        "mod_pb_photobooth_doremon_4_o": {
+          "frame_id": "mod_pb_photobooth_doremon_4_o",
+          "section_id": 10,
+          "section_name": "Frame Cartoon",
+          "order_id": 19,
+          "name": "Doremon 4 Ô",
+          "layout_id": "custom",
+          "requires_gold": true,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "photo_count": 4,
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.0651,
+              "top": 0.0652,
+              "right": 0.4849,
+              "bottom": 0.4764,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 1,
+              "left": 0.5193,
+              "top": 0.0652,
+              "right": 0.9391,
+              "bottom": 0.4764,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 2,
+              "left": 0.0651,
+              "top": 0.50715,
+              "right": 0.4849,
+              "bottom": 0.90125,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 3,
+              "left": 0.5192,
+              "top": 0.50715,
+              "right": 0.9432,
+              "bottom": 0.90125,
+              "shape": "rounded",
+              "rot": 0.0
+            }
+          ],
+          "image_path": "frames/photobooth-mod/mod_pb_photobooth_doremon_4_o.png",
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_doremon_4_o.png.enc"
+        },
+        "mod_pb_photobooth_doraemon": {
+          "frame_id": "mod_pb_photobooth_doraemon",
+          "section_id": 10,
+          "section_name": "Frame Cartoon",
+          "order_id": 20,
+          "name": "Photobooth Doraemon",
+          "layout_id": "custom",
+          "requires_gold": true,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "photo_count": 4,
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.12035,
+              "top": 0.15805,
+              "right": 0.46305,
+              "bottom": 0.47935,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 1,
+              "left": 0.52345,
+              "top": 0.1619,
+              "right": 0.93895,
+              "bottom": 0.5131,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 2,
+              "left": 0.09895,
+              "top": 0.503,
+              "right": 0.48445,
+              "bottom": 0.8928,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 3,
+              "left": 0.52405,
+              "top": 0.52835,
+              "right": 0.90095,
+              "bottom": 0.89245,
+              "shape": "rounded",
+              "rot": 0.0
+            }
+          ],
+          "image_path": "frames/photobooth-mod/mod_pb_photobooth_doraemon.png",
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_doraemon.png.enc"
+        },
+        "mod_pb_photobooth_shinchan": {
+          "frame_id": "mod_pb_photobooth_shinchan",
+          "section_id": 10,
+          "section_name": "Frame Cartoon",
+          "order_id": 21,
+          "name": "Photobooth Shinchan",
+          "layout_id": "custom",
+          "requires_gold": true,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "photo_count": 4,
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.11975,
+              "top": 0.1366,
+              "right": 0.50525,
+              "bottom": 0.5092,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 1,
+              "left": 0.52405,
+              "top": 0.14485,
+              "right": 0.90095,
+              "bottom": 0.52175,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 2,
+              "left": 0.11555,
+              "top": 0.5279,
+              "right": 0.50105,
+              "bottom": 0.9305,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 3,
+              "left": 0.5318,
+              "top": 0.52775,
+              "right": 0.9516,
+              "bottom": 0.93465,
+              "shape": "rounded",
+              "rot": 0.0
+            }
+          ],
+          "image_path": "frames/photobooth-mod/mod_pb_photobooth_shinchan.png",
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_shinchan.png.enc"
+        },
+        "mod_pb_frame_hello_kitty_mw23a844": {
+          "frame_id": "mod_pb_frame_hello_kitty_mw23a844",
+          "section_id": 10,
+          "section_name": "Frame Cartoon",
+          "order_id": 22,
+          "name": "Khung Hello Kitty Hồng",
+          "layout_id": "custom",
+          "requires_gold": true,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "photo_count": 4,
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.04835,
+              "top": 0.02365,
+              "right": 0.47665,
+              "bottom": 0.43055,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 1,
+              "left": 0.5191,
+              "top": 0.02365,
+              "right": 0.9517,
+              "bottom": 0.43055,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 2,
+              "left": 0.04835,
+              "top": 0.43215,
+              "right": 0.47665,
+              "bottom": 0.82625,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 3,
+              "left": 0.5191,
+              "top": 0.43215,
+              "right": 0.9517,
+              "bottom": 0.82625,
+              "shape": "rounded",
+              "rot": 0.0
+            }
+          ],
+          "image_path": "frames/photobooth-mod/mod_pb_frame_hello_kitty_mw23a844.png",
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_frame_hello_kitty_mw23a844.png.enc"
+        },
+        "mod_pb_khung_nh_hello_kitty_b_n": {
+          "frame_id": "mod_pb_khung_nh_hello_kitty_b_n",
+          "section_id": 10,
+          "section_name": "Frame Cartoon",
+          "order_id": 23,
+          "name": "Kitty Bốn Ô Pastel",
+          "layout_id": "custom",
+          "requires_gold": true,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "photo_count": 4,
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.0539,
+              "top": 0.07575,
+              "right": 0.4929,
+              "bottom": 0.48085,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 1,
+              "left": 0.5114,
+              "top": 0.07575,
+              "right": 0.9548,
+              "bottom": 0.48085,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 2,
+              "left": 0.05835,
+              "top": 0.49555,
+              "right": 0.49285,
+              "bottom": 0.89625,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 3,
+              "left": 0.51135,
+              "top": 0.49555,
+              "right": 0.95925,
+              "bottom": 0.89625,
+              "shape": "rounded",
+              "rot": 0.0
+            }
+          ],
+          "image_path": "frames/photobooth-mod/mod_pb_khung_nh_hello_kitty_b_n.png",
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_khung_nh_hello_kitty_b_n.png.enc"
+        },
+        "mod_pb_khung_photobooth_kh_ng_long_v_ng": {
+          "frame_id": "mod_pb_khung_photobooth_kh_ng_long_v_ng",
+          "section_id": 10,
+          "section_name": "Frame Cartoon",
+          "order_id": 24,
+          "name": "Khung Photobooth Khủng Long Vàng",
+          "layout_id": "custom",
+          "requires_gold": true,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "photo_count": 4,
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.0186,
+              "top": 0.03975,
+              "right": 0.4898,
+              "bottom": 0.48945,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 1,
+              "left": 0.5102,
+              "top": 0.03975,
+              "right": 0.9814,
+              "bottom": 0.48945,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 2,
+              "left": 0.0186,
+              "top": 0.51045,
+              "right": 0.4898,
+              "bottom": 0.96875,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 3,
+              "left": 0.5102,
+              "top": 0.51045,
+              "right": 0.9814,
+              "bottom": 0.96875,
+              "shape": "rounded",
+              "rot": 0.0
+            }
+          ],
+          "image_path": "frames/photobooth-mod/mod_pb_khung_photobooth_kh_ng_long_v_ng.png",
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_khung_photobooth_kh_ng_long_v_ng.png.enc"
+        },
+        "mod_pb_khung_photobooth_pastel_b_n_nh": {
+          "frame_id": "mod_pb_khung_photobooth_pastel_b_n_nh",
+          "section_id": 10,
+          "section_name": "Frame Cartoon",
+          "order_id": 25,
+          "name": "Khung Photobooth Pastel Bốn Ảnh",
+          "layout_id": "custom",
+          "requires_gold": true,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "photo_count": 4,
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.06155,
+              "top": 0.06095,
+              "right": 0.47625,
+              "bottom": 0.41585,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 1,
+              "left": 0.52795,
+              "top": 0.04335,
+              "right": 0.94265,
+              "bottom": 0.42485,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 2,
+              "left": 0.05725,
+              "top": 0.47415,
+              "right": 0.48055,
+              "bottom": 0.90885,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 3,
+              "left": 0.54515,
+              "top": 0.50925,
+              "right": 0.93385,
+              "bottom": 0.89955,
+              "shape": "rounded",
+              "rot": 0.0
+            }
+          ],
+          "image_path": "frames/photobooth-mod/mod_pb_khung_photobooth_pastel_b_n_nh.png",
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_khung_photobooth_pastel_b_n_nh.png.enc"
         }
       }
     },
@@ -3549,6 +4069,653 @@
           "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/frame-basic/0632-film2.png.enc",
           "source_filename": "0632_film2_6a6cd95d455b0.png",
           "source_page": "https://photo.freehihi.com/frames"
+        },
+        "mod_pb_photobooth_1": {
+          "frame_id": "mod_pb_photobooth_1",
+          "section_id": 11,
+          "section_name": "Frame Basic",
+          "order_id": 21,
+          "name": "Polaroid 1 ảnh",
+          "layout_id": "custom",
+          "requires_gold": true,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "photo_count": 1,
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.04895,
+              "top": 0.04895,
+              "right": 0.95105,
+              "bottom": 0.79165,
+              "shape": "rounded",
+              "rot": 0.0
+            }
+          ],
+          "image_path": "frames/photobooth-mod/mod_pb_photobooth_1.png",
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_1.png.enc"
+        },
+        "mod_pb_photobooth_2": {
+          "frame_id": "mod_pb_photobooth_2",
+          "section_id": 11,
+          "section_name": "Frame Basic",
+          "order_id": 22,
+          "name": "Photobooth 2 ảnh",
+          "layout_id": "custom",
+          "requires_gold": true,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "photo_count": 2,
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.08025,
+              "top": 0.0612,
+              "right": 0.91975,
+              "bottom": 0.4638,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 1,
+              "left": 0.08025,
+              "top": 0.4862,
+              "right": 0.91975,
+              "bottom": 0.8846,
+              "shape": "rounded",
+              "rot": 0.0
+            }
+          ],
+          "image_path": "frames/photobooth-mod/mod_pb_photobooth_2.png",
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_2.png.enc"
+        },
+        "mod_pb_photobooth_3": {
+          "frame_id": "mod_pb_photobooth_3",
+          "section_id": 11,
+          "section_name": "Frame Basic",
+          "order_id": 23,
+          "name": "Photobooth 3 ảnh",
+          "layout_id": "custom",
+          "requires_gold": true,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "photo_count": 3,
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.08025,
+              "top": 0.06055,
+              "right": 0.91975,
+              "bottom": 0.51025,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 1,
+              "left": 0.0862,
+              "top": 0.5327,
+              "right": 0.4888,
+              "bottom": 0.8839,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 2,
+              "left": 0.5112,
+              "top": 0.5327,
+              "right": 0.9138,
+              "bottom": 0.8839,
+              "shape": "rounded",
+              "rot": 0.0
+            }
+          ],
+          "image_path": "frames/photobooth-mod/mod_pb_photobooth_3.png",
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_3.png.enc"
+        },
+        "mod_pb_photobooth_4cut": {
+          "frame_id": "mod_pb_photobooth_4cut",
+          "section_id": 11,
+          "section_name": "Frame Basic",
+          "order_id": 24,
+          "name": "Photobooth 4 ô",
+          "layout_id": "custom",
+          "requires_gold": true,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "photo_count": 4,
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.10735,
+              "top": 0.17915,
+              "right": 0.48425,
+              "bottom": 0.48325,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 1,
+              "left": 0.51575,
+              "top": 0.17915,
+              "right": 0.89265,
+              "bottom": 0.48325,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 2,
+              "left": 0.10735,
+              "top": 0.51665,
+              "right": 0.48425,
+              "bottom": 0.82075,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 3,
+              "left": 0.51575,
+              "top": 0.51665,
+              "right": 0.89265,
+              "bottom": 0.82075,
+              "shape": "rounded",
+              "rot": 0.0
+            }
+          ],
+          "image_path": "frames/photobooth-mod/mod_pb_photobooth_4cut.png",
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_4cut.png.enc"
+        },
+        "mod_pb_photobooth_film": {
+          "frame_id": "mod_pb_photobooth_film",
+          "section_id": 11,
+          "section_name": "Frame Basic",
+          "order_id": 25,
+          "name": "Cuộn phim 4 ảnh",
+          "layout_id": "custom",
+          "requires_gold": true,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "photo_count": 4,
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.0862,
+              "top": 0.0991,
+              "right": 0.4888,
+              "bottom": 0.4675,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 1,
+              "left": 0.51125,
+              "top": 0.0991,
+              "right": 0.90955,
+              "bottom": 0.4675,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 2,
+              "left": 0.0862,
+              "top": 0.4908,
+              "right": 0.4888,
+              "bottom": 0.8592,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 3,
+              "left": 0.51125,
+              "top": 0.4908,
+              "right": 0.90955,
+              "bottom": 0.8592,
+              "shape": "rounded",
+              "rot": 0.0
+            }
+          ],
+          "image_path": "frames/photobooth-mod/mod_pb_photobooth_film.png",
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_film.png.enc"
+        },
+        "mod_pb_khung_photobooth_b_n_sao_tr_ng_trong_su_t": {
+          "frame_id": "mod_pb_khung_photobooth_b_n_sao_tr_ng_trong_su_t",
+          "section_id": 11,
+          "section_name": "Frame Basic",
+          "order_id": 26,
+          "name": "Photobooth 4 Sao Trắng",
+          "layout_id": "custom",
+          "requires_gold": true,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "photo_count": 4,
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.03555,
+              "top": 0.03555,
+              "right": 0.48525,
+              "bottom": 0.48525,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 1,
+              "left": 0.51475,
+              "top": 0.03555,
+              "right": 0.96445,
+              "bottom": 0.48525,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 2,
+              "left": 0.03555,
+              "top": 0.51055,
+              "right": 0.48525,
+              "bottom": 0.96025,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 3,
+              "left": 0.51475,
+              "top": 0.51055,
+              "right": 0.96025,
+              "bottom": 0.96025,
+              "shape": "rounded",
+              "rot": 0.0
+            }
+          ],
+          "image_path": "frames/photobooth-mod/mod_pb_khung_photobooth_b_n_sao_tr_ng_trong_su_t.png",
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_khung_photobooth_b_n_sao_tr_ng_trong_su_t.png.enc"
+        },
+        "mod_pb_khung_photobooth_vintage_n_u_b_n": {
+          "frame_id": "mod_pb_khung_photobooth_vintage_n_u_b_n",
+          "section_id": 11,
+          "section_name": "Frame Basic",
+          "order_id": 27,
+          "name": "Photobooth Vintage Nâu",
+          "layout_id": "custom",
+          "requires_gold": true,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "photo_count": 4,
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.0763,
+              "top": 0.07885,
+              "right": 0.4735,
+              "bottom": 0.47115,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 1,
+              "left": 0.5137,
+              "top": 0.07885,
+              "right": 0.9109,
+              "bottom": 0.47115,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 2,
+              "left": 0.0763,
+              "top": 0.51415,
+              "right": 0.4735,
+              "bottom": 0.91565,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 3,
+              "left": 0.5137,
+              "top": 0.51415,
+              "right": 0.9109,
+              "bottom": 0.91565,
+              "shape": "rounded",
+              "rot": 0.0
+            }
+          ],
+          "image_path": "frames/photobooth-mod/mod_pb_khung_photobooth_vintage_n_u_b_n.png",
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_khung_photobooth_vintage_n_u_b_n.png.enc"
+        },
+        "mod_pb_photobooth_cute": {
+          "frame_id": "mod_pb_photobooth_cute",
+          "section_id": 11,
+          "section_name": "Frame Basic",
+          "order_id": 28,
+          "name": "Photobooth Cute",
+          "layout_id": "custom",
+          "requires_gold": true,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "photo_count": 1,
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.13125,
+              "top": 0.13125,
+              "right": 0.86875,
+              "bottom": 0.86875,
+              "shape": "rounded",
+              "rot": 0.0
+            }
+          ],
+          "image_path": "frames/photobooth-mod/mod_pb_photobooth_cute.png",
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_cute.png.enc"
+        },
+        "mod_pb_filter_photobooth_frame": {
+          "frame_id": "mod_pb_filter_photobooth_frame",
+          "section_id": 11,
+          "section_name": "Frame Basic",
+          "order_id": 29,
+          "name": "Filter Photobooth Frame",
+          "layout_id": "custom",
+          "requires_gold": true,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "photo_count": 4,
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.0398,
+              "top": 0.0398,
+              "right": 0.481,
+              "bottom": 0.481,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 1,
+              "left": 0.519,
+              "top": 0.0398,
+              "right": 0.9602,
+              "bottom": 0.481,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 2,
+              "left": 0.0398,
+              "top": 0.519,
+              "right": 0.481,
+              "bottom": 0.9602,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 3,
+              "left": 0.519,
+              "top": 0.519,
+              "right": 0.9602,
+              "bottom": 0.9602,
+              "shape": "rounded",
+              "rot": 0.0
+            }
+          ],
+          "image_path": "frames/photobooth-mod/mod_pb_filter_photobooth_frame.png",
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_filter_photobooth_frame.png.enc"
+        },
+        "mod_pb_photobooth_blush_pink": {
+          "frame_id": "mod_pb_photobooth_blush_pink",
+          "section_id": 11,
+          "section_name": "Frame Basic",
+          "order_id": 30,
+          "name": "Photobooth Hồng Baby",
+          "layout_id": "custom",
+          "requires_gold": true,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "photo_count": 4,
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.0398,
+              "top": 0.0398,
+              "right": 0.481,
+              "bottom": 0.481,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 1,
+              "left": 0.519,
+              "top": 0.0398,
+              "right": 0.9602,
+              "bottom": 0.481,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 2,
+              "left": 0.0398,
+              "top": 0.519,
+              "right": 0.481,
+              "bottom": 0.9602,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 3,
+              "left": 0.519,
+              "top": 0.519,
+              "right": 0.9602,
+              "bottom": 0.9602,
+              "shape": "rounded",
+              "rot": 0.0
+            }
+          ],
+          "image_path": "frames/photobooth-mod/mod_pb_photobooth_blush_pink.png",
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_blush_pink.png.enc"
+        },
+        "mod_pb_photobooth_classic_white": {
+          "frame_id": "mod_pb_photobooth_classic_white",
+          "section_id": 11,
+          "section_name": "Frame Basic",
+          "order_id": 31,
+          "name": "Photobooth Trắng Kem",
+          "layout_id": "custom",
+          "requires_gold": true,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "photo_count": 4,
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.0398,
+              "top": 0.0398,
+              "right": 0.481,
+              "bottom": 0.481,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 1,
+              "left": 0.519,
+              "top": 0.0398,
+              "right": 0.9602,
+              "bottom": 0.481,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 2,
+              "left": 0.0398,
+              "top": 0.519,
+              "right": 0.481,
+              "bottom": 0.9602,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 3,
+              "left": 0.519,
+              "top": 0.519,
+              "right": 0.9602,
+              "bottom": 0.9602,
+              "shape": "rounded",
+              "rot": 0.0
+            }
+          ],
+          "image_path": "frames/photobooth-mod/mod_pb_photobooth_classic_white.png",
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_classic_white.png.enc"
+        },
+        "mod_pb_photobooth_daisy_clean": {
+          "frame_id": "mod_pb_photobooth_daisy_clean",
+          "section_id": 11,
+          "section_name": "Frame Basic",
+          "order_id": 32,
+          "name": "Photobooth Hoa Cúc",
+          "layout_id": "custom",
+          "requires_gold": true,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "photo_count": 4,
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.0398,
+              "top": 0.0398,
+              "right": 0.481,
+              "bottom": 0.481,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 1,
+              "left": 0.519,
+              "top": 0.0398,
+              "right": 0.9602,
+              "bottom": 0.481,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 2,
+              "left": 0.0398,
+              "top": 0.519,
+              "right": 0.481,
+              "bottom": 0.9602,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 3,
+              "left": 0.519,
+              "top": 0.519,
+              "right": 0.9602,
+              "bottom": 0.9602,
+              "shape": "rounded",
+              "rot": 0.0
+            }
+          ],
+          "image_path": "frames/photobooth-mod/mod_pb_photobooth_daisy_clean.png",
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_daisy_clean.png.enc"
+        },
+        "mod_pb_photobooth_vintage_film": {
+          "frame_id": "mod_pb_photobooth_vintage_film",
+          "section_id": 11,
+          "section_name": "Frame Basic",
+          "order_id": 33,
+          "name": "Photobooth Màu Phim",
+          "layout_id": "custom",
+          "requires_gold": true,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "photo_count": 4,
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.0398,
+              "top": 0.0398,
+              "right": 0.481,
+              "bottom": 0.481,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 1,
+              "left": 0.519,
+              "top": 0.0398,
+              "right": 0.9602,
+              "bottom": 0.481,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 2,
+              "left": 0.0398,
+              "top": 0.519,
+              "right": 0.481,
+              "bottom": 0.9602,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 3,
+              "left": 0.519,
+              "top": 0.519,
+              "right": 0.9602,
+              "bottom": 0.9602,
+              "shape": "rounded",
+              "rot": 0.0
+            }
+          ],
+          "image_path": "frames/photobooth-mod/mod_pb_photobooth_vintage_film.png",
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_vintage_film.png.enc"
+        },
+        "mod_pb_photobooth_y2k_black": {
+          "frame_id": "mod_pb_photobooth_y2k_black",
+          "section_id": 11,
+          "section_name": "Frame Basic",
+          "order_id": 34,
+          "name": "Photobooth Đen Y2K",
+          "layout_id": "custom",
+          "requires_gold": true,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "photo_count": 4,
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.0398,
+              "top": 0.0398,
+              "right": 0.481,
+              "bottom": 0.481,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 1,
+              "left": 0.519,
+              "top": 0.0398,
+              "right": 0.9602,
+              "bottom": 0.481,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 2,
+              "left": 0.0398,
+              "top": 0.519,
+              "right": 0.481,
+              "bottom": 0.9602,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 3,
+              "left": 0.519,
+              "top": 0.519,
+              "right": 0.9602,
+              "bottom": 0.9602,
+              "shape": "rounded",
+              "rot": 0.0
+            }
+          ],
+          "image_path": "frames/photobooth-mod/mod_pb_photobooth_y2k_black.png",
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_y2k_black.png.enc"
         }
       }
     },
@@ -7021,6 +8188,221 @@
           "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/frame-amazing/0664-huyen-ao-man-em.png.enc",
           "source_filename": "0664_huyen-ao-man-em_6ae6acfaee7e4.png",
           "source_page": "https://photo.freehihi.com/frames"
+        },
+        "mod_pb_filter_photobooth": {
+          "frame_id": "mod_pb_filter_photobooth",
+          "section_id": 13,
+          "section_name": "Frame Amazing ⭐️",
+          "order_id": 46,
+          "name": "PhotoBooth Sóng Biển",
+          "layout_id": "custom",
+          "requires_gold": true,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "photo_count": 2,
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.4703,
+              "top": 0.13665,
+              "right": 0.7577,
+              "bottom": 0.40715,
+              "shape": "rounded",
+              "rot": 7.5
+            },
+            {
+              "index": 1,
+              "left": 0.26775,
+              "top": 0.498,
+              "right": 0.54245,
+              "bottom": 0.7668,
+              "shape": "rounded",
+              "rot": -13.5
+            }
+          ],
+          "image_path": "frames/photobooth-mod/mod_pb_filter_photobooth.png",
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_filter_photobooth.png.enc"
+        },
+        "mod_pb_photobooth_huan_hoa_hong": {
+          "frame_id": "mod_pb_photobooth_huan_hoa_hong",
+          "section_id": 13,
+          "section_name": "Frame Amazing ⭐️",
+          "order_id": 47,
+          "name": "Huấn Hoa Hồng",
+          "layout_id": "custom",
+          "requires_gold": true,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "photo_count": 4,
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.16645,
+              "top": 0.1495,
+              "right": 0.49195,
+              "bottom": 0.4879,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 1,
+              "left": 0.50805,
+              "top": 0.1495,
+              "right": 0.83355,
+              "bottom": 0.4879,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 2,
+              "left": 0.16645,
+              "top": 0.51255,
+              "right": 0.48775,
+              "bottom": 0.81665,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 3,
+              "left": 0.50805,
+              "top": 0.5125,
+              "right": 0.83355,
+              "bottom": 0.8209,
+              "shape": "rounded",
+              "rot": 0.0
+            }
+          ],
+          "image_path": "frames/photobooth-mod/mod_pb_photobooth_huan_hoa_hong.png",
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_huan_hoa_hong.png.enc"
+        },
+        "mod_pb_photobooth_denim_b_n_trong_su_t": {
+          "frame_id": "mod_pb_photobooth_denim_b_n_trong_su_t",
+          "section_id": 13,
+          "section_name": "Frame Amazing ⭐️",
+          "order_id": 48,
+          "name": "Photobooth Locket Việt Nam",
+          "layout_id": "custom",
+          "requires_gold": true,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "photo_count": 4,
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.0424,
+              "top": 0.04755,
+              "right": 0.4802,
+              "bottom": 0.43205,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 1,
+              "left": 0.4983,
+              "top": 0.04745,
+              "right": 0.9449,
+              "bottom": 0.44095,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 2,
+              "left": 0.0424,
+              "top": 0.4789,
+              "right": 0.4802,
+              "bottom": 0.8543,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 3,
+              "left": 0.51125,
+              "top": 0.4925,
+              "right": 0.94895,
+              "bottom": 0.8453,
+              "shape": "rounded",
+              "rot": 0.0
+            }
+          ],
+          "image_path": "frames/photobooth-mod/mod_pb_photobooth_denim_b_n_trong_su_t.png",
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_denim_b_n_trong_su_t.png.enc"
+        },
+        "mod_pb_frame_locket_cua_to_mvtvvya8": {
+          "frame_id": "mod_pb_frame_locket_cua_to_mvtvvya8",
+          "section_id": 13,
+          "section_name": "Frame Amazing ⭐️",
+          "order_id": 49,
+          "name": "Khung Locket Của Tớ",
+          "layout_id": "custom",
+          "requires_gold": true,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "photo_count": 4,
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.0365,
+              "top": 0.04015,
+              "right": 0.4883,
+              "bottom": 0.46985,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 1,
+              "left": 0.5163,
+              "top": 0.04015,
+              "right": 0.9635,
+              "bottom": 0.46985,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 2,
+              "left": 0.0365,
+              "top": 0.50355,
+              "right": 0.4883,
+              "bottom": 0.91005,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 3,
+              "left": 0.5163,
+              "top": 0.50355,
+              "right": 0.9635,
+              "bottom": 0.91005,
+              "shape": "rounded",
+              "rot": 0.0
+            }
+          ],
+          "image_path": "frames/photobooth-mod/mod_pb_frame_locket_cua_to_mvtvvya8.png",
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_frame_locket_cua_to_mvtvvya8.png.enc"
+        },
+        "mod_pb_photobooth_spotify_mvyy2chu": {
+          "frame_id": "mod_pb_photobooth_spotify_mvyy2chu",
+          "section_id": 13,
+          "section_name": "Frame Amazing ⭐️",
+          "order_id": 50,
+          "name": "Photobooth Spotify",
+          "layout_id": "custom",
+          "requires_gold": true,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "photo_count": 1,
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.0031,
+              "top": 0.0031,
+              "right": 0.9969,
+              "bottom": 0.9385,
+              "shape": "rounded",
+              "rot": 0.0
+            }
+          ],
+          "image_path": "frames/photobooth-mod/mod_pb_photobooth_spotify_mvyy2chu.png",
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_spotify_mvyy2chu.png.enc"
         }
       }
     },
@@ -11449,6 +12831,92 @@
           "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/frame-su-kien/0654-vang-trang-ngot-ngao.png.enc",
           "source_filename": "0654_vang-trang-ngot-ngao_6aae5b95e9b50.png",
           "source_page": "https://photo.freehihi.com/frames"
+        },
+        "mod_pb_ptb_tet_4_anh_lixi": {
+          "frame_id": "mod_pb_ptb_tet_4_anh_lixi",
+          "section_id": 18,
+          "section_name": "Frame Sự Kiện",
+          "order_id": 11,
+          "name": "Photobooth Tết Lì Xì (4 Ảnh)",
+          "layout_id": "custom",
+          "requires_gold": true,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "photo_count": 4,
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.06835,
+              "top": 0.15205,
+              "right": 0.49505,
+              "bottom": 0.49275,
+              "shape": "rounded",
+              "rot": -9.15
+            },
+            {
+              "index": 1,
+              "left": 0.5259,
+              "top": 0.09485,
+              "right": 0.9443,
+              "bottom": 0.46895,
+              "shape": "rounded",
+              "rot": 4.73
+            },
+            {
+              "index": 2,
+              "left": 0.0561,
+              "top": 0.60115,
+              "right": 0.4747,
+              "bottom": 0.88725,
+              "shape": "rounded",
+              "rot": -9.39
+            },
+            {
+              "index": 3,
+              "left": 0.49845,
+              "top": 0.5612,
+              "right": 0.92875,
+              "bottom": 0.8668,
+              "shape": "rounded",
+              "rot": 4.32
+            }
+          ],
+          "image_path": "frames/photobooth-mod/mod_pb_ptb_tet_4_anh_lixi.png",
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_ptb_tet_4_anh_lixi.png.enc"
+        },
+        "mod_pb_ptb_tet_2_anh": {
+          "frame_id": "mod_pb_ptb_tet_2_anh",
+          "section_id": 18,
+          "section_name": "Frame Sự Kiện",
+          "order_id": 12,
+          "name": "Photobooth Tết Đôi (2 Ảnh)",
+          "layout_id": "custom",
+          "requires_gold": true,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "photo_count": 2,
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.5131,
+              "top": 0.2281,
+              "right": 0.9353,
+              "bottom": 0.6305,
+              "shape": "rounded",
+              "rot": 9.33
+            },
+            {
+              "index": 1,
+              "left": 0.0879,
+              "top": 0.3844,
+              "right": 0.5121,
+              "bottom": 0.7766,
+              "shape": "rounded",
+              "rot": -10.7
+            }
+          ],
+          "image_path": "frames/photobooth-mod/mod_pb_ptb_tet_2_anh.png",
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_ptb_tet_2_anh.png.enc"
         }
       }
     },
@@ -12303,6 +13771,58 @@
           "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/frame-chup-cung-idol/0597-james-cortis.png.enc",
           "source_filename": "0597_james-cortis_6a1d27c86e757.png",
           "source_page": "https://photo.freehihi.com/frames"
+        },
+        "mod_pb_photobooth_kpop": {
+          "frame_id": "mod_pb_photobooth_kpop",
+          "section_id": 19,
+          "section_name": "Frame Chụp Cùng Idol",
+          "order_id": 12,
+          "name": "Photobooth K-Pop Cổ Điển",
+          "layout_id": "custom",
+          "requires_gold": true,
+          "frame_width_px": 960,
+          "frame_height_px": 960,
+          "photo_count": 4,
+          "photo_windows": [
+            {
+              "index": 0,
+              "left": 0.1917,
+              "top": 0.0835,
+              "right": 0.4771,
+              "bottom": 0.4625,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 1,
+              "left": 0.5235,
+              "top": 0.0835,
+              "right": 0.8435,
+              "bottom": 0.4671,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 2,
+              "left": 0.16605,
+              "top": 0.50205,
+              "right": 0.48175,
+              "bottom": 0.89035,
+              "shape": "rounded",
+              "rot": 0.0
+            },
+            {
+              "index": 3,
+              "left": 0.5232,
+              "top": 0.51135,
+              "right": 0.8648,
+              "bottom": 0.89025,
+              "shape": "rounded",
+              "rot": 0.0
+            }
+          ],
+          "image_path": "frames/photobooth-mod/mod_pb_photobooth_kpop.png",
+          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_kpop.png.enc"
         }
       }
     },
@@ -12884,1689 +14404,6 @@
           "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/frame-chup-anh-cung-idol/0365-blackpink.png.enc",
           "source_filename": "0365_blackpink_thu_lai.png",
           "source_page": "user-provided"
-        }
-      }
-    },
-    "9001": {
-      "section_id": 9001,
-      "name": "Photobooth Studio (Mod)",
-      "order_id": 10,
-      "frames": {
-        "mod_pb_filter_photobooth": {
-          "frame_id": "mod_pb_filter_photobooth",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 1,
-          "name": "PhotoBooth Sóng Biển",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 2,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.4703,
-              "top": 0.13665,
-              "right": 0.7577,
-              "bottom": 0.40715,
-              "shape": "rounded",
-              "rot": 7.5
-            },
-            {
-              "index": 1,
-              "left": 0.26775,
-              "top": 0.498,
-              "right": 0.54245,
-              "bottom": 0.7668,
-              "shape": "rounded",
-              "rot": -13.5
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_filter_photobooth.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_filter_photobooth.png.enc"
-        },
-        "mod_pb_ptb_tet_4_anh_lixi": {
-          "frame_id": "mod_pb_ptb_tet_4_anh_lixi",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 2,
-          "name": "Photobooth Tết Lì Xì (4 Ảnh)",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 4,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.06835,
-              "top": 0.15205,
-              "right": 0.49505,
-              "bottom": 0.49275,
-              "shape": "rounded",
-              "rot": -9.15
-            },
-            {
-              "index": 1,
-              "left": 0.5259,
-              "top": 0.09485,
-              "right": 0.9443,
-              "bottom": 0.46895,
-              "shape": "rounded",
-              "rot": 4.73
-            },
-            {
-              "index": 2,
-              "left": 0.0561,
-              "top": 0.60115,
-              "right": 0.4747,
-              "bottom": 0.88725,
-              "shape": "rounded",
-              "rot": -9.39
-            },
-            {
-              "index": 3,
-              "left": 0.49845,
-              "top": 0.5612,
-              "right": 0.92875,
-              "bottom": 0.8668,
-              "shape": "rounded",
-              "rot": 4.32
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_ptb_tet_4_anh_lixi.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_ptb_tet_4_anh_lixi.png.enc"
-        },
-        "mod_pb_ptb_tet_2_anh": {
-          "frame_id": "mod_pb_ptb_tet_2_anh",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 3,
-          "name": "Photobooth Tết Đôi (2 Ảnh)",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 2,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.5131,
-              "top": 0.2281,
-              "right": 0.9353,
-              "bottom": 0.6305,
-              "shape": "rounded",
-              "rot": 9.33
-            },
-            {
-              "index": 1,
-              "left": 0.0879,
-              "top": 0.3844,
-              "right": 0.5121,
-              "bottom": 0.7766,
-              "shape": "rounded",
-              "rot": -10.7
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_ptb_tet_2_anh.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_ptb_tet_2_anh.png.enc"
-        },
-        "mod_pb_photobooth_1": {
-          "frame_id": "mod_pb_photobooth_1",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 4,
-          "name": "Polaroid 1 ảnh",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 1,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.04895,
-              "top": 0.04895,
-              "right": 0.95105,
-              "bottom": 0.79165,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_photobooth_1.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_1.png.enc"
-        },
-        "mod_pb_photobooth_2": {
-          "frame_id": "mod_pb_photobooth_2",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 5,
-          "name": "Photobooth 2 ảnh",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 2,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.08025,
-              "top": 0.0612,
-              "right": 0.91975,
-              "bottom": 0.4638,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 1,
-              "left": 0.08025,
-              "top": 0.4862,
-              "right": 0.91975,
-              "bottom": 0.8846,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_photobooth_2.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_2.png.enc"
-        },
-        "mod_pb_photobooth_3": {
-          "frame_id": "mod_pb_photobooth_3",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 6,
-          "name": "Photobooth 3 ảnh",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 3,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.08025,
-              "top": 0.06055,
-              "right": 0.91975,
-              "bottom": 0.51025,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 1,
-              "left": 0.0862,
-              "top": 0.5327,
-              "right": 0.4888,
-              "bottom": 0.8839,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 2,
-              "left": 0.5112,
-              "top": 0.5327,
-              "right": 0.9138,
-              "bottom": 0.8839,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_photobooth_3.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_3.png.enc"
-        },
-        "mod_pb_photobooth_4cut": {
-          "frame_id": "mod_pb_photobooth_4cut",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 7,
-          "name": "Photobooth 4 ô",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 4,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.10735,
-              "top": 0.17915,
-              "right": 0.48425,
-              "bottom": 0.48325,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 1,
-              "left": 0.51575,
-              "top": 0.17915,
-              "right": 0.89265,
-              "bottom": 0.48325,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 2,
-              "left": 0.10735,
-              "top": 0.51665,
-              "right": 0.48425,
-              "bottom": 0.82075,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 3,
-              "left": 0.51575,
-              "top": 0.51665,
-              "right": 0.89265,
-              "bottom": 0.82075,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_photobooth_4cut.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_4cut.png.enc"
-        },
-        "mod_pb_photobooth_film": {
-          "frame_id": "mod_pb_photobooth_film",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 8,
-          "name": "Cuộn phim 4 ảnh",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 4,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.0862,
-              "top": 0.0991,
-              "right": 0.4888,
-              "bottom": 0.4675,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 1,
-              "left": 0.51125,
-              "top": 0.0991,
-              "right": 0.90955,
-              "bottom": 0.4675,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 2,
-              "left": 0.0862,
-              "top": 0.4908,
-              "right": 0.4888,
-              "bottom": 0.8592,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 3,
-              "left": 0.51125,
-              "top": 0.4908,
-              "right": 0.90955,
-              "bottom": 0.8592,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_photobooth_film.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_film.png.enc"
-        },
-        "mod_pb_photobooth_kpop": {
-          "frame_id": "mod_pb_photobooth_kpop",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 9,
-          "name": "Photobooth K-Pop Cổ Điển",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 4,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.1917,
-              "top": 0.0835,
-              "right": 0.4771,
-              "bottom": 0.4625,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 1,
-              "left": 0.5235,
-              "top": 0.0835,
-              "right": 0.8435,
-              "bottom": 0.4671,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 2,
-              "left": 0.16605,
-              "top": 0.50205,
-              "right": 0.48175,
-              "bottom": 0.89035,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 3,
-              "left": 0.5232,
-              "top": 0.51135,
-              "right": 0.8648,
-              "bottom": 0.89025,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_photobooth_kpop.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_kpop.png.enc"
-        },
-        "mod_pb_photobooth_manga": {
-          "frame_id": "mod_pb_photobooth_manga",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 10,
-          "name": "Manga Photobooth 4 Ô",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 4,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.1452,
-              "top": 0.1284,
-              "right": 0.4964,
-              "bottom": 0.4882,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 1,
-              "left": 0.50325,
-              "top": 0.1284,
-              "right": 0.88015,
-              "bottom": 0.4882,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 2,
-              "left": 0.1283,
-              "top": 0.4869,
-              "right": 0.4967,
-              "bottom": 0.8381,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 3,
-              "left": 0.50325,
-              "top": 0.48715,
-              "right": 0.88015,
-              "bottom": 0.82125,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_photobooth_manga.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_manga.png.enc"
-        },
-        "mod_pb_photobooth_ghibli": {
-          "frame_id": "mod_pb_photobooth_ghibli",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 11,
-          "name": "Ghibli Photobooth 4 Ô",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 4,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.17035,
-              "top": 0.1212,
-              "right": 0.51725,
-              "bottom": 0.3996,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 1,
-              "left": 0.52395,
-              "top": 0.1212,
-              "right": 0.90945,
-              "bottom": 0.3996,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 2,
-              "left": 0.17035,
-              "top": 0.4207,
-              "right": 0.51725,
-              "bottom": 0.7377,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 3,
-              "left": 0.52445,
-              "top": 0.4207,
-              "right": 0.86715,
-              "bottom": 0.7377,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_photobooth_ghibli.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_ghibli.png.enc"
-        },
-        "mod_pb_photobooth_naruto_4_o": {
-          "frame_id": "mod_pb_photobooth_naruto_4_o",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 12,
-          "name": "Naruto 4 Ô",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 4,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.09895,
-              "top": 0.09895,
-              "right": 0.48445,
-              "bottom": 0.48445,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 1,
-              "left": 0.5155,
-              "top": 0.09895,
-              "right": 0.9053,
-              "bottom": 0.48445,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 2,
-              "left": 0.09895,
-              "top": 0.5155,
-              "right": 0.48445,
-              "bottom": 0.9053,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 3,
-              "left": 0.5155,
-              "top": 0.5155,
-              "right": 0.9053,
-              "bottom": 0.9053,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_photobooth_naruto_4_o.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_naruto_4_o.png.enc"
-        },
-        "mod_pb_photobooth_doremon_4_o": {
-          "frame_id": "mod_pb_photobooth_doremon_4_o",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 13,
-          "name": "Doremon 4 Ô",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 4,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.0651,
-              "top": 0.0652,
-              "right": 0.4849,
-              "bottom": 0.4764,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 1,
-              "left": 0.5193,
-              "top": 0.0652,
-              "right": 0.9391,
-              "bottom": 0.4764,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 2,
-              "left": 0.0651,
-              "top": 0.50715,
-              "right": 0.4849,
-              "bottom": 0.90125,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 3,
-              "left": 0.5192,
-              "top": 0.50715,
-              "right": 0.9432,
-              "bottom": 0.90125,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_photobooth_doremon_4_o.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_doremon_4_o.png.enc"
-        },
-        "mod_pb_photobooth_huan_hoa_hong": {
-          "frame_id": "mod_pb_photobooth_huan_hoa_hong",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 14,
-          "name": "Huấn Hoa Hồng",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 4,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.16645,
-              "top": 0.1495,
-              "right": 0.49195,
-              "bottom": 0.4879,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 1,
-              "left": 0.50805,
-              "top": 0.1495,
-              "right": 0.83355,
-              "bottom": 0.4879,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 2,
-              "left": 0.16645,
-              "top": 0.51255,
-              "right": 0.48775,
-              "bottom": 0.81665,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 3,
-              "left": 0.50805,
-              "top": 0.5125,
-              "right": 0.83355,
-              "bottom": 0.8209,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_photobooth_huan_hoa_hong.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_huan_hoa_hong.png.enc"
-        },
-        "mod_pb_photobooth_doraemon": {
-          "frame_id": "mod_pb_photobooth_doraemon",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 15,
-          "name": "Photobooth Doraemon",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 4,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.12035,
-              "top": 0.15805,
-              "right": 0.46305,
-              "bottom": 0.47935,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 1,
-              "left": 0.52345,
-              "top": 0.1619,
-              "right": 0.93895,
-              "bottom": 0.5131,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 2,
-              "left": 0.09895,
-              "top": 0.503,
-              "right": 0.48445,
-              "bottom": 0.8928,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 3,
-              "left": 0.52405,
-              "top": 0.52835,
-              "right": 0.90095,
-              "bottom": 0.89245,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_photobooth_doraemon.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_doraemon.png.enc"
-        },
-        "mod_pb_photobooth_shinchan": {
-          "frame_id": "mod_pb_photobooth_shinchan",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 16,
-          "name": "Photobooth Shinchan",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 4,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.11975,
-              "top": 0.1366,
-              "right": 0.50525,
-              "bottom": 0.5092,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 1,
-              "left": 0.52405,
-              "top": 0.14485,
-              "right": 0.90095,
-              "bottom": 0.52175,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 2,
-              "left": 0.11555,
-              "top": 0.5279,
-              "right": 0.50105,
-              "bottom": 0.9305,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 3,
-              "left": 0.5318,
-              "top": 0.52775,
-              "right": 0.9516,
-              "bottom": 0.93465,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_photobooth_shinchan.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_shinchan.png.enc"
-        },
-        "mod_pb_photobooth_denim_b_n_trong_su_t": {
-          "frame_id": "mod_pb_photobooth_denim_b_n_trong_su_t",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 17,
-          "name": "Photobooth Locket Việt Nam",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 4,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.0424,
-              "top": 0.04755,
-              "right": 0.4802,
-              "bottom": 0.43205,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 1,
-              "left": 0.4983,
-              "top": 0.04745,
-              "right": 0.9449,
-              "bottom": 0.44095,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 2,
-              "left": 0.0424,
-              "top": 0.4789,
-              "right": 0.4802,
-              "bottom": 0.8543,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 3,
-              "left": 0.51125,
-              "top": 0.4925,
-              "right": 0.94895,
-              "bottom": 0.8453,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_photobooth_denim_b_n_trong_su_t.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_denim_b_n_trong_su_t.png.enc"
-        },
-        "mod_pb_khung_photobooth_b_n_sao_tr_ng_trong_su_t": {
-          "frame_id": "mod_pb_khung_photobooth_b_n_sao_tr_ng_trong_su_t",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 18,
-          "name": "Photobooth 4 Sao Trắng",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 4,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.03555,
-              "top": 0.03555,
-              "right": 0.48525,
-              "bottom": 0.48525,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 1,
-              "left": 0.51475,
-              "top": 0.03555,
-              "right": 0.96445,
-              "bottom": 0.48525,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 2,
-              "left": 0.03555,
-              "top": 0.51055,
-              "right": 0.48525,
-              "bottom": 0.96025,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 3,
-              "left": 0.51475,
-              "top": 0.51055,
-              "right": 0.96025,
-              "bottom": 0.96025,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_khung_photobooth_b_n_sao_tr_ng_trong_su_t.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_khung_photobooth_b_n_sao_tr_ng_trong_su_t.png.enc"
-        },
-        "mod_pb_khung_photobooth_vintage_n_u_b_n": {
-          "frame_id": "mod_pb_khung_photobooth_vintage_n_u_b_n",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 19,
-          "name": "Photobooth Vintage Nâu",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 4,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.0763,
-              "top": 0.07885,
-              "right": 0.4735,
-              "bottom": 0.47115,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 1,
-              "left": 0.5137,
-              "top": 0.07885,
-              "right": 0.9109,
-              "bottom": 0.47115,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 2,
-              "left": 0.0763,
-              "top": 0.51415,
-              "right": 0.4735,
-              "bottom": 0.91565,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 3,
-              "left": 0.5137,
-              "top": 0.51415,
-              "right": 0.9109,
-              "bottom": 0.91565,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_khung_photobooth_vintage_n_u_b_n.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_khung_photobooth_vintage_n_u_b_n.png.enc"
-        },
-        "mod_pb_frame_photobooth_2_mvwex7u3": {
-          "frame_id": "mod_pb_frame_photobooth_2_mvwex7u3",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 20,
-          "name": "Photobooth baby",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 4,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.06155,
-              "top": 0.06095,
-              "right": 0.47625,
-              "bottom": 0.41585,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 1,
-              "left": 0.52795,
-              "top": 0.04335,
-              "right": 0.94265,
-              "bottom": 0.42485,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 2,
-              "left": 0.05725,
-              "top": 0.47415,
-              "right": 0.48055,
-              "bottom": 0.90885,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 3,
-              "left": 0.54515,
-              "top": 0.50925,
-              "right": 0.93385,
-              "bottom": 0.89955,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_frame_photobooth_2_mvwex7u3.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_frame_photobooth_2_mvwex7u3.png.enc"
-        },
-        "mod_pb_frame_locket_cua_to_mvtvvya8": {
-          "frame_id": "mod_pb_frame_locket_cua_to_mvtvvya8",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 21,
-          "name": "Khung Locket Của Tớ",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 4,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.0365,
-              "top": 0.04015,
-              "right": 0.4883,
-              "bottom": 0.46985,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 1,
-              "left": 0.5163,
-              "top": 0.04015,
-              "right": 0.9635,
-              "bottom": 0.46985,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 2,
-              "left": 0.0365,
-              "top": 0.50355,
-              "right": 0.4883,
-              "bottom": 0.91005,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 3,
-              "left": 0.5163,
-              "top": 0.50355,
-              "right": 0.9635,
-              "bottom": 0.91005,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_frame_locket_cua_to_mvtvvya8.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_frame_locket_cua_to_mvtvvya8.png.enc"
-        },
-        "mod_pb_frame_hello_kitty_mw23a844": {
-          "frame_id": "mod_pb_frame_hello_kitty_mw23a844",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 22,
-          "name": "Khung Hello Kitty Hồng",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 4,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.04835,
-              "top": 0.02365,
-              "right": 0.47665,
-              "bottom": 0.43055,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 1,
-              "left": 0.5191,
-              "top": 0.02365,
-              "right": 0.9517,
-              "bottom": 0.43055,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 2,
-              "left": 0.04835,
-              "top": 0.43215,
-              "right": 0.47665,
-              "bottom": 0.82625,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 3,
-              "left": 0.5191,
-              "top": 0.43215,
-              "right": 0.9517,
-              "bottom": 0.82625,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_frame_hello_kitty_mw23a844.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_frame_hello_kitty_mw23a844.png.enc"
-        },
-        "mod_pb_khung_nh_hello_kitty_b_n": {
-          "frame_id": "mod_pb_khung_nh_hello_kitty_b_n",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 23,
-          "name": "Kitty Bốn Ô Pastel",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 4,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.0539,
-              "top": 0.07575,
-              "right": 0.4929,
-              "bottom": 0.48085,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 1,
-              "left": 0.5114,
-              "top": 0.07575,
-              "right": 0.9548,
-              "bottom": 0.48085,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 2,
-              "left": 0.05835,
-              "top": 0.49555,
-              "right": 0.49285,
-              "bottom": 0.89625,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 3,
-              "left": 0.51135,
-              "top": 0.49555,
-              "right": 0.95925,
-              "bottom": 0.89625,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_khung_nh_hello_kitty_b_n.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_khung_nh_hello_kitty_b_n.png.enc"
-        },
-        "mod_pb_photobooth_cute": {
-          "frame_id": "mod_pb_photobooth_cute",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 24,
-          "name": "Photobooth Cute",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 1,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.13125,
-              "top": 0.13125,
-              "right": 0.86875,
-              "bottom": 0.86875,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_photobooth_cute.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_cute.png.enc"
-        },
-        "mod_pb_frame_khung_capybara_peach_cute": {
-          "frame_id": "mod_pb_frame_khung_capybara_peach_cute",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 25,
-          "name": "Khung Kid",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 4,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.0186,
-              "top": 0.03975,
-              "right": 0.4898,
-              "bottom": 0.48945,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 1,
-              "left": 0.5102,
-              "top": 0.03975,
-              "right": 0.9814,
-              "bottom": 0.48945,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 2,
-              "left": 0.0186,
-              "top": 0.51045,
-              "right": 0.4898,
-              "bottom": 0.96875,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 3,
-              "left": 0.5102,
-              "top": 0.51045,
-              "right": 0.9814,
-              "bottom": 0.96875,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_frame_khung_capybara_peach_cute.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_frame_khung_capybara_peach_cute.png.enc"
-        },
-        "mod_pb_filter_photobooth_frame": {
-          "frame_id": "mod_pb_filter_photobooth_frame",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 26,
-          "name": "Filter Photobooth Frame",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 4,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.0398,
-              "top": 0.0398,
-              "right": 0.481,
-              "bottom": 0.481,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 1,
-              "left": 0.519,
-              "top": 0.0398,
-              "right": 0.9602,
-              "bottom": 0.481,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 2,
-              "left": 0.0398,
-              "top": 0.519,
-              "right": 0.481,
-              "bottom": 0.9602,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 3,
-              "left": 0.519,
-              "top": 0.519,
-              "right": 0.9602,
-              "bottom": 0.9602,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_filter_photobooth_frame.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_filter_photobooth_frame.png.enc"
-        },
-        "mod_pb_photobooth_spotify_mvyy2chu": {
-          "frame_id": "mod_pb_photobooth_spotify_mvyy2chu",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 27,
-          "name": "Photobooth Spotify",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 1,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.0031,
-              "top": 0.0031,
-              "right": 0.9969,
-              "bottom": 0.9385,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_photobooth_spotify_mvyy2chu.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_spotify_mvyy2chu.png.enc"
-        },
-        "mod_pb_khung_photobooth_c_n_con_ti_m_b_nh": {
-          "frame_id": "mod_pb_khung_photobooth_c_n_con_ti_m_b_nh",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 28,
-          "name": "Khung Photobooth Cún Con Tiệm Bánh",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 4,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.06155,
-              "top": 0.06095,
-              "right": 0.47625,
-              "bottom": 0.41585,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 1,
-              "left": 0.52795,
-              "top": 0.04335,
-              "right": 0.94265,
-              "bottom": 0.42485,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 2,
-              "left": 0.05725,
-              "top": 0.47415,
-              "right": 0.48055,
-              "bottom": 0.90885,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 3,
-              "left": 0.54515,
-              "top": 0.50925,
-              "right": 0.93385,
-              "bottom": 0.89955,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_khung_photobooth_c_n_con_ti_m_b_nh.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_khung_photobooth_c_n_con_ti_m_b_nh.png.enc"
-        },
-        "mod_pb_khung_photobooth_kh_ng_long_v_ng": {
-          "frame_id": "mod_pb_khung_photobooth_kh_ng_long_v_ng",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 29,
-          "name": "Khung Photobooth Khủng Long Vàng",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 4,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.0186,
-              "top": 0.03975,
-              "right": 0.4898,
-              "bottom": 0.48945,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 1,
-              "left": 0.5102,
-              "top": 0.03975,
-              "right": 0.9814,
-              "bottom": 0.48945,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 2,
-              "left": 0.0186,
-              "top": 0.51045,
-              "right": 0.4898,
-              "bottom": 0.96875,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 3,
-              "left": 0.5102,
-              "top": 0.51045,
-              "right": 0.9814,
-              "bottom": 0.96875,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_khung_photobooth_kh_ng_long_v_ng.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_khung_photobooth_kh_ng_long_v_ng.png.enc"
-        },
-        "mod_pb_khung_photobooth_pastel_b_n_nh": {
-          "frame_id": "mod_pb_khung_photobooth_pastel_b_n_nh",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 30,
-          "name": "Khung Photobooth Pastel Bốn Ảnh",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 4,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.06155,
-              "top": 0.06095,
-              "right": 0.47625,
-              "bottom": 0.41585,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 1,
-              "left": 0.52795,
-              "top": 0.04335,
-              "right": 0.94265,
-              "bottom": 0.42485,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 2,
-              "left": 0.05725,
-              "top": 0.47415,
-              "right": 0.48055,
-              "bottom": 0.90885,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 3,
-              "left": 0.54515,
-              "top": 0.50925,
-              "right": 0.93385,
-              "bottom": 0.89955,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_khung_photobooth_pastel_b_n_nh.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_khung_photobooth_pastel_b_n_nh.png.enc"
-        },
-        "mod_pb_photobooth_blush_pink": {
-          "frame_id": "mod_pb_photobooth_blush_pink",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 31,
-          "name": "Photobooth Hồng Baby",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 4,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.0398,
-              "top": 0.0398,
-              "right": 0.481,
-              "bottom": 0.481,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 1,
-              "left": 0.519,
-              "top": 0.0398,
-              "right": 0.9602,
-              "bottom": 0.481,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 2,
-              "left": 0.0398,
-              "top": 0.519,
-              "right": 0.481,
-              "bottom": 0.9602,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 3,
-              "left": 0.519,
-              "top": 0.519,
-              "right": 0.9602,
-              "bottom": 0.9602,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_photobooth_blush_pink.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_blush_pink.png.enc"
-        },
-        "mod_pb_photobooth_classic_white": {
-          "frame_id": "mod_pb_photobooth_classic_white",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 32,
-          "name": "Photobooth Trắng Kem",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 4,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.0398,
-              "top": 0.0398,
-              "right": 0.481,
-              "bottom": 0.481,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 1,
-              "left": 0.519,
-              "top": 0.0398,
-              "right": 0.9602,
-              "bottom": 0.481,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 2,
-              "left": 0.0398,
-              "top": 0.519,
-              "right": 0.481,
-              "bottom": 0.9602,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 3,
-              "left": 0.519,
-              "top": 0.519,
-              "right": 0.9602,
-              "bottom": 0.9602,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_photobooth_classic_white.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_classic_white.png.enc"
-        },
-        "mod_pb_photobooth_daisy_clean": {
-          "frame_id": "mod_pb_photobooth_daisy_clean",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 33,
-          "name": "Photobooth Hoa Cúc",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 4,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.0398,
-              "top": 0.0398,
-              "right": 0.481,
-              "bottom": 0.481,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 1,
-              "left": 0.519,
-              "top": 0.0398,
-              "right": 0.9602,
-              "bottom": 0.481,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 2,
-              "left": 0.0398,
-              "top": 0.519,
-              "right": 0.481,
-              "bottom": 0.9602,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 3,
-              "left": 0.519,
-              "top": 0.519,
-              "right": 0.9602,
-              "bottom": 0.9602,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_photobooth_daisy_clean.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_daisy_clean.png.enc"
-        },
-        "mod_pb_photobooth_vintage_film": {
-          "frame_id": "mod_pb_photobooth_vintage_film",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 34,
-          "name": "Photobooth Màu Phim",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 4,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.0398,
-              "top": 0.0398,
-              "right": 0.481,
-              "bottom": 0.481,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 1,
-              "left": 0.519,
-              "top": 0.0398,
-              "right": 0.9602,
-              "bottom": 0.481,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 2,
-              "left": 0.0398,
-              "top": 0.519,
-              "right": 0.481,
-              "bottom": 0.9602,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 3,
-              "left": 0.519,
-              "top": 0.519,
-              "right": 0.9602,
-              "bottom": 0.9602,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_photobooth_vintage_film.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_vintage_film.png.enc"
-        },
-        "mod_pb_photobooth_y2k_black": {
-          "frame_id": "mod_pb_photobooth_y2k_black",
-          "section_id": 9001,
-          "section_name": "Photobooth Studio (Mod)",
-          "order_id": 35,
-          "name": "Photobooth Đen Y2K",
-          "layout_id": "custom",
-          "requires_gold": false,
-          "frame_width_px": 960,
-          "frame_height_px": 960,
-          "photo_count": 4,
-          "photo_windows": [
-            {
-              "index": 0,
-              "left": 0.0398,
-              "top": 0.0398,
-              "right": 0.481,
-              "bottom": 0.481,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 1,
-              "left": 0.519,
-              "top": 0.0398,
-              "right": 0.9602,
-              "bottom": 0.481,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 2,
-              "left": 0.0398,
-              "top": 0.519,
-              "right": 0.481,
-              "bottom": 0.9602,
-              "shape": "rounded",
-              "rot": 0.0
-            },
-            {
-              "index": 3,
-              "left": 0.519,
-              "top": 0.519,
-              "right": 0.9602,
-              "bottom": 0.9602,
-              "shape": "rounded",
-              "rot": 0.0
-            }
-          ],
-          "image_path": "frames/photobooth-mod/mod_pb_photobooth_y2k_black.png",
-          "image_url": "https://raw.githubusercontent.com/dfnt-notsuy/Forket-Assests/main/frames/photobooth-mod/mod_pb_photobooth_y2k_black.png.enc"
         }
       }
     }
